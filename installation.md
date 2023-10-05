@@ -54,3 +54,59 @@ websocket-auth-key: "" # must be the same in web server auth key
 ## Step 4: Customize Configuration (Optional)
 
 You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
+
+
+
+# 🚀 WebSocket Configuration Guide
+
+To set up the WebSocket server for your Minecraft plugin, follow these steps:
+
+1. **Prerequisites**:
+   - Make sure Node.js is installed on your system. You can download it from [here](https://nodejs.org/). ⚙️
+
+2. **Download WebSocket Server**:
+   - Click the following link to access the WebSocket Server repository: [WebSocket Server Repository](https://github.com/Vallerian/MelodyMine) 🌐
+   - Download the repository by clicking the "Download" button and selecting "ZIP." 📥
+
+3. **Move Files**:
+   - After downloading, extract the contents from the ZIP file. 📂
+
+4. **Create a '.env' File**:
+   - In the 'web/server' folder, create a new file named '.env.' 📝
+
+5. **Configure the '.env' File**:
+   - Open the '.env' file with a text editor and fill it in with the following information:
+
+     ```plaintext
+     DATABASE_URL=""            # Enter your MySQL database URL here. 🗄️
+     PORT=4000                  # This is the server port, defaulting to 4000 (optional). 🌐
+     WEBSOCKE_PLUGIN_AUTH_KEY="" # Set this value to match the key configured in your plugin. 🔑
+     WEBSOCKE_WEB_AUTH_KEY=""    # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
+     ```
+
+6. **Install Dependencies**:
+   - Navigate to the 'web/server' folder using your terminal.
+
+     ```bash
+     cd path/to/your/web/server
+     ```
+
+   - Run the following command to install all the necessary libraries:
+
+     ```bash
+     npm i
+     ```
+
+7. **Generate Prisma**:
+   - Execute the following command to set up the Prisma configuration:
+
+     ```bash
+     npx prisma generate
+     ```
+
+8. **Start WebSocket Server**:
+   - Finally, you can start the WebSocket server by running the following command:
+
+     ```bash
+     npm start
+     ```
