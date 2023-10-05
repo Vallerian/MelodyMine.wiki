@@ -64,8 +64,12 @@ You can customize or modify other configurations as needed in relation to your s
 
 To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
+## Step 1: Download Nodejs
+
 1. **Prerequisites** 
  - Make sure Node.js is installed on your system. You can download it from [here](https://nodejs.org/). ⚙️
+
+## Step 1: WebSocket Server
 
 2. **Download WebSocket Server**:
    - Click the following link to access the WebSocket Server repository: [WebSocket Server Repository](https://github.com/Vallerian/MelodyMine) 🌐
