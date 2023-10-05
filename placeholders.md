@@ -4,10 +4,10 @@ Before you start using the placeholders provided by this Minecraft plugin, ensur
 
 Here is a list of the placeholders you can use in your server:
 
-## 1. **%melodymine_server%** 
+### 1. **%melodymine_server%** 
    - Shows the server's online status on the website. 🌐
 
-## 2. **%melodymine_web%**
+### 2. **%melodymine_web%**
    - Displays the online status of players on the website. You can also show custom data from the config.yml file. 🕹️
 ```yaml
 placeholder-web-online-true: "Online"
