@@ -225,7 +225,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
      ```
 
 ## Step 5: **Generate Prisma**:
-   - Execute the following command to set up the Generate Prisma:
+   - Execute the following command to set up the Prisma configuration:
 
      ```bash
      npx prisma generate
