@@ -148,9 +148,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
 1. **Create a '.env' File** 📝 - In the 'web/server' folder, create a new file named '.env.' 
 
-## Step 5: Configure .Env
-
-1. **Configure the '.env' File**:
+2. **Configure the '.env' File**:
    - Open the '.env' file with a text editor and fill it in with the following information:
 
      ```plaintext
@@ -160,7 +158,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      WEBSOCKE_WEB_AUTH_KEY=""    # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
      ```
 
-## Step 6: Install Dependencies and Run Server
+## Step 5: Install Dependencies and Run Server
 
 1. **Install Dependencies**:
    - Navigate to the 'web/server' folder using your terminal.
@@ -175,14 +173,14 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      npm i
      ```
 
-7. **Generate Prisma**:
+## Step 7: **Generate Prisma**:
    - Execute the following command to set up the Prisma configuration:
 
      ```bash
      npx prisma generate
      ```
 
-8. **Start WebSocket Server**:
+## Step 8: **Start WebSocket Server**:
    - Finally, you can start the WebSocket server by running the following command:
 
      ```bash
