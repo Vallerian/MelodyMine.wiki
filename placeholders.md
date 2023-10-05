@@ -15,7 +15,8 @@ placeholder-web-online-false: "Offline"
 ```
 
 ### 3. **%melodymine_voice%**
-   - Indicates the voice status of players, whether their voice is active or not.  You can also show custom data from the config.yml file. 🗣️
+   - Indicates the voice status of players, whether their voice is active or not. 
+   `- You can also show custom data from the config.yml file. 🗣️`
 ```yaml
 placeholder-voice-active-true: "Active"
 placeholder-voice-active-false: "Inactive"
