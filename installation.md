@@ -130,11 +130,15 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
 Now, we need to install the client-side server for your Minecraft plugin. Follow these steps carefully:
 
-## Step 1: **Create a '.env' File**:
+## Step 1: **Download WebSocket Server**:
+   - Click the following link to access the Client Server repository: [WebSocket Client Repository](https://github.com/Vallerian/MelodyMine) 🌐
+   - Download the repository by clicking the "Download" button and selecting "ZIP." 📥
+
+## Step 2: **Create a '.env' File**:
    - Navigate to the 'web/client' folder directory.
    - Create a new file named `.env`. 📝
 
-## Step 2: **Configure the '.env' File**:
+## Step 3: **Configure the '.env' File**:
    - Open the newly created `.env` file and enter the following data:
 
      ```plaintext
@@ -148,21 +152,21 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
 
      - Format the ICE_SERVERS section as a JSON string. For example, if you want to use Metered's ICE servers, create an account on the [Metered website](https://www.metered.ca/), obtain your ICE server details, and fill them in the ICE_SERVERS section. If you prefer to set up your own ICE servers, follow [this guide](https://medium.com/av-transcode/what-is-webrtc-and-how-to-setup-stun-turn-server-for-webrtc-communication-63314728b9d0) to create and format your ICE server details as a JSON string for ICE_SERVERS. 🧊
 
-## Step 3: **Install Required Libraries**:
+## Step 4: **Install Required Libraries**:
    - Go back to the 'web/client' folder and open a terminal. 🖥️
 
      ```bash
      npm i
      ```
 
-## Step 4: **Generate Client-Side Server**:
+## Step 5: **Generate Client-Side Server**:
    - Execute the following command to set up the client-side server:
 
      ```bash
      npx prisma generate
      ```
 
-## Step 5: **Build and Start the Server**:
+## Step 6: **Build and Start the Server**:
    - Build the project:
 
      ```bash
@@ -175,7 +179,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
      npm start
      ```
 
-## Step 6: **Important Note - AuthMe Support**:
+## Step 7: **Important Note - AuthMe Support**:
    - If you want AuthMe support for your server, you must have a MySQL database dedicated to AuthMe. 🏦
    - Create a table in the MySQL database specifically for AuthMe and configure it in the client website. 📊
    - In the AuthMe plugin configuration in the 'plugins' folder, enable 'mySQLPlayerUUID: 'uuid'' by setting it to 'on' (it is off by default). 🧩
