@@ -123,3 +123,64 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      ```bash
      npm start
      ```
+
+
+
+# 🌐 MelodyMine Website Configuration
+
+Now, we need to install the client-side server for your Minecraft plugin. Follow these steps carefully:
+
+## 1. **Create a '.env' File**:
+   - Navigate to the 'web/client' folder directory.
+   - Create a new file named `.env`. 📝
+
+## 2. **Configure the '.env' File**:
+   - Open the newly created `.env` file and enter the following data:
+
+     ```plaintext
+     DATABASE_URL=""          # Your MySQL database URL.
+     NEXTAUTH_SECRET=""       # Generate a secret key for NextAuth (keep it private). 🔐
+     NEXTAUTH_URL=""          # Your website's URL. 🌐
+     WEBSOCKET_URL=""         # The URL of your WebSocket server. 🚀
+     WEBSOCKET_KEY=""         # Use the key from your WebSocket server's .env file (keep it private). 🔑
+     ICE_SERVERS='[{"urls":"melodyUrl","username":"melodyUsername","credential":"YeWJB"}]'
+     ```
+
+     - Format the ICE_SERVERS section as a JSON string. For example, if you want to use Metered's ICE servers, create an account on the [Metered website](https://www.metered.ca/), obtain your ICE server details, and fill them in the ICE_SERVERS section. If you prefer to set up your own ICE servers, follow [this guide](https://medium.com/av-transcode/what-is-webrtc-and-how-to-setup-stun-turn-server-for-webrtc-communication-63314728b9d0) to create and format your ICE server details as a JSON string for ICE_SERVERS. 🧊
+
+## 3. **Install Required Libraries**:
+   - Go back to the 'web/client' folder and open a terminal. 🖥️
+
+     ```bash
+     npm i
+     ```
+
+## 4. **Generate Client-Side Server**:
+   - Execute the following command to set up the client-side server:
+
+     ```bash
+     npx prisma generate
+     ```
+
+## 5. **Build and Start the Server**:
+   - Build the project:
+
+     ```bash
+     npm run build
+     ```
+
+   - After the build is complete, start the client-side server:
+
+     ```bash
+     npm start
+     ```
+
+## 6. **Important Note - AuthMe Support**:
+   - If you want AuthMe support for your server, you must have a MySQL database dedicated to AuthMe. 🏦
+   - Create a table in the MySQL database specifically for AuthMe and configure it in the client website. 📊
+   - In the AuthMe plugin configuration in the 'plugins' folder, enable 'mySQLPlayerUUID: 'uuid'' by setting it to 'on' (it is off by default). 🧩
+   - Ensure that the column name is set to 'uuid'. 🗃️
+
+
+##  **Support**:
+All the necessary tasks have been outlined for you. You can now use MelodyMine without any issues. If you encounter any problems during the installation of MelodyMine, feel free to contact us on Discord at this [link](https://discord.com/users/403446004193558531). 🚧🚀🤝
