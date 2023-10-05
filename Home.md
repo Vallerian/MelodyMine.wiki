@@ -5,7 +5,7 @@ Welcome to the MelodyMine Wiki! This is your one-stop resource to get started wi
 ## Useful Links 🌐
 
 - [**Wiki**](https://github.com/vallerian/MelodyMine/wiki): Detailed documentation to help you get started.
-- [**Installation Guide**](https://github.com/vallerian/MelodyMine/wiki/installation): Step-by-step instructions for installing MelodyMine.
+- [**Installation**](https://github.com/vallerian/MelodyMine/wiki/installation): Step-by-step instructions for installing MelodyMine.
 - [**Commands**](https://github.com/vallerian/MelodyMine/wiki/Commands): Explore the list of available commands.
 - [**Permissions**](https://github.com/vallerian/MelodyMine/wiki/Permissions): Find information about permissions.
 - [**Placeholders**](https://github.com/vallerian/MelodyMine/wiki/Placeholders): Discover placeholder details.
