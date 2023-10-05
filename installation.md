@@ -18,7 +18,7 @@ Follow these steps to install the MelodyMine plugin on your Minecraft server:
 
 2. **Database Configuration** 🗃️ - Fill out the database configurations like host, user, password, port, database_name .
 
-<img style="border-radius:10px;border:1px solid white" src="https://cdn.discordapp.com/attachments/1159034838783893567/1159411929757007923/image.png?ex=6530ed80&is=651e7880&hm=f0b34cc23c5778c05e4af78ffda69033a1b67158d506e09818d4873d02b50d77&"/>
+<img style="border-radius:10px;border: 1px solid white;" src="https://cdn.discordapp.com/attachments/1159034838783893567/1159411929757007923/image.png?ex=6530ed80&is=651e7880&hm=f0b34cc23c5778c05e4af78ffda69033a1b67158d506e09818d4873d02b50d77&"/>
 
 3. **Server Configuration** 🎮 - If you have multiple game modes, ensure the name you set in the 'server' section is unique.
 
