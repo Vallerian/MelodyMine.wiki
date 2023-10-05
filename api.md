@@ -1,1 +1,74 @@
-soon...
+# MelodyMine Plugin API Documentation
+
+Welcome to the documentation for MelodyMine plugin's API. This page provides details about the available events and methods for our plugin.
+
+## Events
+
+### PlayerJoinWebEvent 🎮
+
+This event occurs when a player joins the website.
+
+### PlayerLeaveWebEvent 🚪
+
+This event occurs when a player leaves the website.
+
+### PlayerStartVoiceEvent 🗣️
+
+This event occurs when a player enables voice on the website.
+
+### PlayerEndVoiceEvent 🤫
+
+This event occurs when a player disables voice on the website.
+
+### PlayerChangeServerEvent 🌐
+
+This event occurs when a player switches from one game mode to another and vice versa.
+
+### PrePlayerEnableAdminModeEvent 🛡️
+
+This event occurs before a player's admin mode is enabled on the server.
+- `(Event can be canceled)`
+
+### PostPlayerEnableAdminModeEvent 🚀
+
+This event occurs after a player's admin mode is enabled on the server.
+
+### PrePlayerDisableAdminModeEvent ⛔
+
+This event occurs before a player's admin mode is disabled on the server.
+- `(Event can be canceled)`
+### PostPlayerDisableAdminModeEvent 🛠️
+
+This event occurs after a player's admin mode is disabled on the server.
+
+### PrePlayerMuteEvent 🔇
+
+This event occurs before a player is muted.
+- `(Event can be canceled)`
+
+### PostPlayerMuteEvent 🔕
+
+This event occurs after a player is muted.
+
+### PrePlayerUnMuteEvent 🔈
+
+This event occurs before a player is unmuted. 
+- `(Event can be canceled)`
+
+### PostPlayerUnMuteEvent 🔊
+
+This event occurs after a player is unmuted.
+
+## MelodyManager Methods
+
+The following methods are available in the `MelodyManager` class that you can use to manage your plugin:
+
+- `mute` 🔇: Mute a player.
+- `unMute` 🔊: Unmute a player.
+- `sendStartLink` 🚀: Send a start link to a player.
+- `enableAdminMode` 🛡️: Enable admin mode for a player.
+- `disableAdminMode` ⛔: Disable admin mode for a player.
+- `enableLogger` 📝: Enable logging for the plugin.
+- `disableLogger` 📴: Disable logging for the plugin.
+
+Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
