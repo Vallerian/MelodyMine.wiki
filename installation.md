@@ -57,7 +57,7 @@ You can customize or modify other configurations as needed in relation to your s
 
 
 
-# 🚀 MelodyMine WebSocket Configuration Guide
+# 🚀 MelodyMine WebSocket Installation Guide
 
 To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
