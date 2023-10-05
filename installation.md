@@ -251,5 +251,5 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - Ensure that the column name is set to 'uuid'. 🗃️
 
 
-##  **Support**:
+##  **Support**
 All the necessary tasks have been outlined for you. You can now use MelodyMine without any issues. If you encounter any problems during the installation of MelodyMine, feel free to contact us on Discord at this [link](https://discord.com/users/403446004193558531). 🚧🚀🤝
