@@ -69,19 +69,23 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 1. **Prerequisites** 
  - Make sure Node.js is installed on your system. You can download it from [here](https://nodejs.org/). ⚙️
 
-## Step 1: WebSocket Server
+## Step 2: Download Repository
 
-2. **Download WebSocket Server**:
+1. **Download WebSocket Server**:
    - Click the following link to access the WebSocket Server repository: [WebSocket Server Repository](https://github.com/Vallerian/MelodyMine) 🌐
    - Download the repository by clicking the "Download" button and selecting "ZIP." 📥
 
-3. **Move Files**:
-   - After downloading, extract the contents from the ZIP file. 📂
+## Step 3: Extract File
 
-4. **Create a '.env' File**:
-   - In the 'web/server' folder, create a new file named '.env.' 📝
+1. **Move Files** 📂 - After downloading, extract the contents from the ZIP file. 
 
-5. **Configure the '.env' File**:
+## Step 4: Extract File
+
+1. **Create a '.env' File** 📝 - In the 'web/server' folder, create a new file named '.env.' 
+
+## Step 5: Configure .Env
+
+1. **Configure the '.env' File**:
    - Open the '.env' file with a text editor and fill it in with the following information:
 
      ```plaintext
@@ -91,7 +95,9 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      WEBSOCKE_WEB_AUTH_KEY=""    # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
      ```
 
-6. **Install Dependencies**:
+## Step 6: Install Dependencies and Run Server
+
+1. **Install Dependencies**:
    - Navigate to the 'web/server' folder using your terminal.
 
      ```bash
