@@ -45,4 +45,4 @@ placeholder-mute-false: "Unmute"
    - Shows the player's status. If the player is muted, it will show "mute." If the player's voice is active, it will show "active." If the player is inactive, it will show "inactive." 🎙️
 
 
-## These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.
+**These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.**
