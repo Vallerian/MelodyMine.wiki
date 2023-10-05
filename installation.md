@@ -55,7 +55,7 @@ websocket-auth-key: "" # must be the same in web server auth key
 
 You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
 
-##
+#
 
 # 🚀 MelodyMine WebSocket Installation Guide
 
