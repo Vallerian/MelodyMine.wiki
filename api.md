@@ -22,7 +22,7 @@ This event occurs when a player disables voice on the website.
 
 ### PlayerChangeServerEvent 🌐
 
-This event occurs when a player switches from one game mode to another and vice versa.
+This event occurs when a player switches from one game mode to another.
 
 ### PrePlayerEnableAdminModeEvent 🛡️
 
