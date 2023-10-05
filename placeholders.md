@@ -44,6 +44,5 @@ placeholder-mute-false: "Unmute"
 8. **%melodymine_status%**:
    - Shows the player's status. If the player is muted, it will show "mute." If the player's voice is active, it will show "active." If the player is inactive, it will show "inactive." 🎙️
 
-These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.
 
-Feel free to use these placeholders to customize your server's messages and enhance your players' experience!
+##These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.
