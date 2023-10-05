@@ -8,7 +8,8 @@ Here is a list of the placeholders you can use in your server:
    - Shows the server's online status on the website. 🌐
 
 ### 2. **%melodymine_web%**
-   - Displays the online status of players on the website. You can also show custom data from the config.yml file. 🕹️
+   - Displays the online status of players on the website. 
+   `- You can also show custom data from the config.yml file. 🕹️`
 ```yaml
 placeholder-web-online-true: "Online"
 placeholder-web-online-false: "Offline"
