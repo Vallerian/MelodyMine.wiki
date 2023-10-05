@@ -8,30 +8,32 @@ Here is a list of the placeholders you can use in your server:
    - Shows the server's online status on the website. 🌐
 
 ### 2. **%melodymine_web%**
-   - Displays the online status of players on the website. 
-   - `You can also show custom data from the config.yml file. 🕹️`
+   - Displays the online status of players on the website. 🕹️
+   - `You can also show custom data from the config.yml file.`
 ```yaml
 placeholder-web-online-true: "Online"
 placeholder-web-online-false: "Offline"
 ```
 
 ### 3. **%melodymine_voice%**
-   - Indicates the voice status of players, whether their voice is active or not. 
-   - `You can also show custom data from the config.yml file. 🗣️`
+   - Indicates the voice status of players, whether their voice is active or not. 🗣️
+   - `You can also show custom data from the config.yml file.`
 ```yaml
 placeholder-voice-active-true: "Active"
 placeholder-voice-active-false: "Inactive"
 ```
 
 ### 4. **%melodymine_adminmode%**
-   -  Displays whether a player is in admin mode online or not. You can also show custom data from the config.yml file. 🛡️
+   -  Displays whether a player is in admin mode online or not. 🛡️
+   - `You can also show custom data from the config.yml file.` 
 ```yaml
 placeholder-adminmode-true: "On"
 placeholder-adminmode-false: "Off"
 ```
 
 ### 5. **%melodymine_mute%**
-   - Shows if a player is muted or unmuted.  You can also show custom data from the config.yml file. 🔇
+   - Shows if a player is muted or unmuted. 🔇
+   - `You can also show custom data from the config.yml file.` 
 ```yaml
 placeholder-mute-true: "Mute"
 placeholder-mute-false: "Unmute"
