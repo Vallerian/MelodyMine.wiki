@@ -53,7 +53,7 @@ websocket-auth-key: "" # must be the same in web server auth key
 
 ## Step 4: Customize Configuration (Optional)
 
-You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
+- You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
 
 ```yml
 
@@ -131,8 +131,8 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
 ## Step 1: Download Nodejs
 
-1. **Prerequisites** 
- - Make sure Node.js is installed on your system. You can download it from [here](https://nodejs.org/). ⚙️
+1. **Prerequisites**:
+   - Make sure Node.js is installed on your system. You can download it from [here](https://nodejs.org/). ⚙️
 
 ## Step 2: Download Repository
 
@@ -173,14 +173,14 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      npm i
      ```
 
-## Step 7: **Generate Prisma**:
+## Step 6: **Generate Prisma**:
    - Execute the following command to set up the Prisma configuration:
 
      ```bash
      npx prisma generate
      ```
 
-## Step 8: **Start WebSocket Server**:
+## Step 7: **Start WebSocket Server**:
    - Finally, you can start the WebSocket server by running the following command:
 
      ```bash
