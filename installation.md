@@ -1,6 +1,6 @@
 # 🚀 MelodyMine Plugin Installation Guide
 
-Follow these steps to install the MelodyMine plugin on your Minecraft server:
+Follow these steps to install the MelodyMine plugin on your Minecraft server
 
 ## Step 1: Download the Plugin
 
