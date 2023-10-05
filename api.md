@@ -27,7 +27,7 @@ This event occurs when a player switches from one game mode to another and vice 
 ### PrePlayerEnableAdminModeEvent 🛡️
 
 This event occurs before a player's admin mode is enabled on the server.
-- `(Event can be canceled)`
+- `(Event Cancellable)`
 
 ### PostPlayerEnableAdminModeEvent 🚀
 
@@ -36,7 +36,7 @@ This event occurs after a player's admin mode is enabled on the server.
 ### PrePlayerDisableAdminModeEvent ⛔
 
 This event occurs before a player's admin mode is disabled on the server.
-- `(Event can be canceled)`
+- `(Event Cancellable)`
 ### PostPlayerDisableAdminModeEvent 🛠️
 
 This event occurs after a player's admin mode is disabled on the server.
@@ -44,7 +44,7 @@ This event occurs after a player's admin mode is disabled on the server.
 ### PrePlayerMuteEvent 🔇
 
 This event occurs before a player is muted.
-- `(Event can be canceled)`
+- `(Event Cancellable)`
 
 ### PostPlayerMuteEvent 🔕
 
@@ -53,7 +53,7 @@ This event occurs after a player is muted.
 ### PrePlayerUnMuteEvent 🔈
 
 This event occurs before a player is unmuted. 
-- `(Event can be canceled)`
+- `(Event Cancellable)`
 
 ### PostPlayerUnMuteEvent 🔊
 
