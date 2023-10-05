@@ -142,11 +142,13 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 
 ## Step 3: Extract File
 
-1. **Move Files** 📂 - After downloading, extract the contents from the ZIP file. 
+1. **Move Files**:  
+   - After downloading, extract the contents from the ZIP file. 📂
 
 ## Step 4: Create .Env
 
-1. **Create a '.env' File** 📝 - In the 'web/server' folder, create a new file named '.env.' 
+1. **Create a '.env' File**:  
+   - In the 'web/server' folder, create a new file named '.env.' 📝
 
 2. **Configure the '.env' File**:
    - Open the '.env' file with a text editor and fill it in with the following information:
