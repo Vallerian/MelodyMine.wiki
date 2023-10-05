@@ -29,5 +29,3 @@ Follow these steps to install the MelodyMine plugin on your Minecraft server:
 ## Step 4: Customize Configuration (Optional)
 
 You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
-
-Enjoy using the MelodyMine plugin on your Minecraft server! 🎉
