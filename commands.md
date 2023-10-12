@@ -1,5 +1,13 @@
 ## MelodyMine Plugin Command Documentation
 
+- **/melodymine start** 🔔
+  - 🔧 **Description**: Get the website login link.
+  - 🔑 **Permission**: [melodymine.start]
+
+- **/melodymine start qrcode** 🔔
+  - 🔧 **Description**: Get the website login QRCode.
+  - 🔑 **Permission**: [melodymine.qrcode]
+
 - **/melodymine reload** 🔄
   - 🔧 **Description**: Used to reload the plugin.
   - 🔑 **Permission**: [melodymine.reload]
