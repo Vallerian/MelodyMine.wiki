@@ -59,7 +59,7 @@ This event occurs before a player is unmuted.
 
 This event occurs after a player is unmuted.
 
-### PreSendQRCodeEvent 📤
+### PreSendQRCodeEvent 📨
 
 This event is triggered before sending a QRCode to a player.
 - `(Event Cancellable)`
@@ -73,7 +73,7 @@ This event is triggered after sending a QRCode to a player.
 This event is triggered before enabling voice for two players.
 - `(Event Cancellable)`
 
-### PostEnableVoiceEvent 🎉
+### PostEnableVoiceEvent 🗣️
 
 This event is triggered after enabling voice for two players.
 
@@ -82,7 +82,7 @@ This event is triggered after enabling voice for two players.
 This event is triggered before disabling voice for two players.
 - `(Event Cancellable)`
 
-### PostDisableVoiceEvent 🔊
+### PostDisableVoiceEvent 🔇
 
 This event is triggered after disabling voice for two players.
 
