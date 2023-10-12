@@ -1,6 +1,6 @@
 ## MelodyMine Plugin Command Documentation
 
-- **/melodymine start** 🔔
+- **/melodymine start link** 🔔
   - 🔧 **Description**: Get the website login link.
   - 🔑 **Permission**: [melodymine.start]
 
