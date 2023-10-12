@@ -39,18 +39,6 @@ placeholder-mute-true: "Mute"
 placeholder-mute-false: "Unmute"
 ```
 
-### **%melodymine_weblogin%**
-   - Shows the last time a player logged into the website. 📅
-
-### **%melodymine_weblogin_ago%**
-   - Displays how long ago a player logged into the website. 🕒
-
-### **%melodymine_weblogout%**
-   - It shows the last time a player logged out from the website. 📆
-
-### **%melodymine_weblogout_ago%**
-   - This placeholder displays how long ago a player logged out from the website. ⏳
-
 ### **%melodymine_status%**
    - Shows the player's status. If the player is muted, it will show "mute." If the player's voice is active, it will show "active." If the player is inactive, it will show "inactive." 🎙️
 
