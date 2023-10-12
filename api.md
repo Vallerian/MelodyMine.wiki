@@ -59,6 +59,42 @@ This event occurs before a player is unmuted.
 
 This event occurs after a player is unmuted.
 
+### PreSendQRCodeEvent 📤
+
+This event is triggered before sending a QRCode to a player.
+- `(Event Cancellable)`
+
+### PostSendQRCodeEvent 📨
+
+This event is triggered after sending a QRCode to a player.
+
+### PreEnableVoiceEvent 🗣️
+
+This event is triggered before enabling voice for two players.
+- `(Event Cancellable)`
+
+### PostEnableVoiceEvent 🎉
+
+This event is triggered after enabling voice for two players.
+
+### PreDisableVoiceEvent 🔇
+
+This event is triggered before disabling voice for two players.
+- `(Event Cancellable)`
+
+### PostDisableVoiceEvent 🔊
+
+This event is triggered after disabling voice for two players.
+
+### PreSetVolumeEvent 🎚
+
+This event is triggered before setting the volume for player to another player.
+- `(Event Cancellable)`
+
+### PostSetVolumeEvent 🎚
+
+This event is triggered after setting the volume for two players.
+
 ## MelodyManager Methods
 
 The following methods are available in the `MelodyManager` class that you can use to manage your plugin:
