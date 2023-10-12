@@ -70,5 +70,10 @@ The following methods are available in the `MelodyManager` class that you can us
 - `disableAdminMode` ⛔: Disable admin mode for a player.
 - `enableLogger` 📝: Enable logging for the plugin.
 - `disableLogger` 📴: Disable logging for the plugin.
+- `enableVoice` 🎤 : Send Player data to website for enable voice connection between two player.
+- `disableVoice` 🔕: Send Player data to website for disable voice connection between two player.
+- `setVolume` 🎚: Set volume for player to another player.
+- `sendStartQRCode` 📔: Send QRCode to player.
+
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
