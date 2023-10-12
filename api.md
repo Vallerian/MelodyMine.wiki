@@ -66,6 +66,7 @@ The following methods are available in the `MelodyManager` class that you can us
 - `mute` 🔇: Mute a player.
 - `unMute` 🔊: Unmute a player.
 - `sendStartLink` 🚀: Send a start link to a player.
+- `sendStartQRCode` 📔: Send QRCode to player.
 - `enableAdminMode` 🛡️: Enable admin mode for a player.
 - `disableAdminMode` ⛔: Disable admin mode for a player.
 - `enableLogger` 📝: Enable logging for the plugin.
@@ -73,7 +74,6 @@ The following methods are available in the `MelodyManager` class that you can us
 - `enableVoice` 🎤 : Send Player data to website for enable voice connection between two player.
 - `disableVoice` 🔕: Send Player data to website for disable voice connection between two player.
 - `setVolume` 🎚: Set volume for player to another player.
-- `sendStartQRCode` 📔: Send QRCode to player.
 
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
