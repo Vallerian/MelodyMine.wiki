@@ -154,10 +154,10 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
    - Open the '.env' file with a text editor and fill it in with the following information:
 
      ```plaintext
-     DATABASE_URL=""            # Enter your MySQL database URL here. 🗄️
+     DATABASE_URL=            # Enter your MySQL database URL here. 🗄️
      PORT=4000                  # This is the server port, defaulting to 4000 (optional). 🌐
-     WEBSOCKE_PLUGIN_AUTH_KEY="" # Set this value to match the key configured in your plugin. 🔑
-     WEBSOCKE_WEB_AUTH_KEY=""    # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
+     WEBSOCKE_PLUGIN_AUTH_KEY= # Set this value to match the key configured in your plugin. 🔑
+     WEBSOCKE_WEB_AUTH_KEY=    # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
      ```
 
 ## Step 5: Install Dependencies and Run Server
@@ -207,12 +207,12 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - Open the newly created `.env` file and enter the following data:
 
      ```plaintext
-     DATABASE_URL=""          # Your MySQL database URL.
-     NEXTAUTH_SECRET=""       # Generate a secret key for NextAuth (keep it private). 🔐
-     NEXTAUTH_URL=""          # Your website's URL. 🌐
-     WEBSOCKET_URL=""         # The URL of your WebSocket server. 🚀
-     WEBSOCKET_KEY=""         # Use the key from your WebSocket server's .env file (keep it private). 🔑
-     ICE_SERVERS='[{"urls":"melodyUrl","username":"melodyUsername","credential":"YeWJB"}]' # like that. 📂
+     DATABASE_URL=          # Your MySQL database URL.
+     NEXTAUTH_SECRET=       # Generate a secret key for NextAuth (keep it private). 🔐
+     NEXTAUTH_URL=          # Your website's URL. 🌐
+     WEBSOCKET_URL=         # The URL of your WebSocket server. 🚀
+     WEBSOCKET_KEY=         # Use the key from your WebSocket server's .env file (keep it private). 🔑
+     ICE_SERVERS=[{"urls":"melodyUrl","username":"melodyUsername","credential":"YeWJB"}] # like that. 📂
      ```
 
      - Format the ICE_SERVERS section as a JSON string. For example, if you want to use Metered's ICE servers, create an account on the [Metered website](https://www.metered.ca/), obtain your ICE server details, and fill them in the ICE_SERVERS section. If you prefer to set up your own ICE servers, follow [this guide](https://medium.com/av-transcode/what-is-webrtc-and-how-to-setup-stun-turn-server-for-webrtc-communication-63314728b9d0) to create and format your ICE server details as a JSON string for ICE_SERVERS. 🧊
