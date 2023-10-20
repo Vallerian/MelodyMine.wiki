@@ -245,10 +245,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
      ```
 
 ## Step 7: **Important Note - AuthMe Support**:
-   - If you want AuthMe support for your server, you must have a MySQL database dedicated to AuthMe. 🏦
-   - Create a table in the MySQL database specifically for AuthMe and configure it in the client website. 📊
-   - In the AuthMe plugin configuration in the 'plugins' folder, enable 'mySQLPlayerUUID: 'uuid'' by setting it to 'on' (it is off by default). 🧩
-   - Ensure that the column name is set to 'uuid'. 🗃️
+   - If you want AuthMe support for your server, you must have a same database for Melodymine and Authme. 🏦
 
 
 ##  **Support**
