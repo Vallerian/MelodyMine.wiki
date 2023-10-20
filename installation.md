@@ -249,7 +249,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
 
 
 ## Step 8: **Install SSL**:
-   - You need to install SSL in website project, also you can follow this Guides to install it. 📥
+   - You need to install SSL ,You can follow this helpful Guides to install SSL. 📥
    - 🛠️ [CertBot](https://certbot.eff.org/instructions) 
    - 🛠️ [Next.js and SSL](https://www.briangetsbinary.com/nextjs/software%20engineering/2023/04/26/nextjs-configuring-localhost-ssl.html)
    - 🛠️ [Setup Certbot on xampp Apache Ubuntu](https://stackoverflow.com/questions/50645588/setup-certbot-on-xampp-apache-ubuntu)
