@@ -253,6 +253,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - 🛠️ [CertBot](https://certbot.eff.org/instructions) 
    - 🛠️ [Next.js and SSL](https://www.briangetsbinary.com/nextjs/software%20engineering/2023/04/26/nextjs-configuring-localhost-ssl.html)
    - 🛠️ [Setup Certbot on xampp Apache Ubuntu](https://stackoverflow.com/questions/50645588/setup-certbot-on-xampp-apache-ubuntu)
+   - 🛠️ [How to set up local SSL with Next.js](https://waltergalvao.dev/how-to-set-up-local-ssl-with-nextjs)
 
 
 ##  **Support**
