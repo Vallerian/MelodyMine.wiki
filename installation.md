@@ -233,21 +233,37 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
 
      - Format the ICE_SERVERS section as a JSON string. For example, if you want to use Metered's ICE servers, create an account on the [Metered website](https://www.metered.ca/), obtain your ICE server details, and fill them in the ICE_SERVERS section. If you prefer to set up your own ICE servers, follow [this guide](https://medium.com/av-transcode/what-is-webrtc-and-how-to-setup-stun-turn-server-for-webrtc-communication-63314728b9d0) to create and format your ICE server details as a JSON string for ICE_SERVERS. 🧊
 
-## Step 4: **Install Required Libraries**:
+## Step 4: Install SSL
+
+1. **Download CertBot**:
+   - Go to the [CertBot](https://certbot.eff.org/instructions) website and follow their guide to navigate through the instructions. Follow the steps to select your platform (Windows / Linux, etc.) and download and install it.
+
+2. **Create `ssl` folder**:
+   - After the installation, you will be provided with several files named (`cert1.pem`, `chain1.pem`, `privkey1.pem`). Create a folder in your client directory named "ssl" and Then, copy these files into the "ssl" folder.
+```plaintext
+   📂client
+      📂ssl               # create this folder.
+         📝cert1.pem
+         📝chain1.pem
+         📝privkey1.pem
+```
+
+
+## Step 5: **Install Required Libraries**:
    - Go back to the 'web/client' folder and open a terminal. 🖥️
 
      ```bash
      npm i
      ```
 
-## Step 5: **Generate Prisma**:
+## Step 6: **Generate Prisma**:
    - Execute the following command to set up the Prisma configuration:
 
      ```bash
      npx prisma generate
      ```
 
-## Step 6: **Build and Start the Server**:
+## Step 7: **Build and Start the Server**:
    - Build the project:
 
      ```bash
@@ -257,20 +273,11 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - After the build is complete, start the client-side server:
 
      ```bash
-     npm start
+     npm run ssl
      ```
 
-## Step 7: **AuthMe Support**:
+## Step 8: **AuthMe Support**:
    - If you want AuthMe support for your server, you must have a same database for Melodymine and Authme. 🏦
-
-
-## Step 8: **Install SSL**:
-   - You need to install SSL ,You can follow this helpful Guides to install SSL. 📥
-   - 🛠️ [CertBot](https://certbot.eff.org/instructions) 
-   - 🛠️ [Next.js and SSL](https://www.briangetsbinary.com/nextjs/software%20engineering/2023/04/26/nextjs-configuring-localhost-ssl.html)
-   - 🛠️ [Setup Certbot on xampp Apache Ubuntu](https://stackoverflow.com/questions/50645588/setup-certbot-on-xampp-apache-ubuntu)
-   - 🛠️ [How to set up local SSL with Next.js](https://waltergalvao.dev/how-to-set-up-local-ssl-with-nextjs)
-
 
 ##  **Support**
 All the necessary tasks have been outlined for you. You can now use MelodyMine without any issues. If you encounter any problems during the installation of MelodyMine, feel free to contact us on Discord at this [link](https://discord.com/users/403446004193558531). 🚧🚀🤝
