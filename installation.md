@@ -161,7 +161,12 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      WEBSOCKE_WEB_AUTH_KEY=       # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
      ```
 
-## Step 5: Install Dependencies and Run Server
+## Step 5: Install SSL
+
+1. **Download CertBot**:
+   - Go to the [CertBot](https://certbot.eff.org/instructions) website and follow their guide to navigate through the instructions. Follow the steps to select your platform (Windows / Linux, etc.) and download and install it.
+
+## Step 6: Install Dependencies and Run Server
 
 1. **Install Dependencies**:
    - Navigate to the 'web/server' folder using your terminal.
@@ -176,14 +181,14 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      npm i
      ```
 
-## Step 6: **Generate Prisma**:
+## Step 7: **Generate Prisma**:
    - Execute the following command to set up the Prisma configuration:
 
      ```bash
      npx prisma generate
      ```
 
-## Step 7: **Start WebSocket Server**:
+## Step 8: **Start WebSocket Server**:
    - Finally, you can start the WebSocket server by running the following command:
 
      ```bash
