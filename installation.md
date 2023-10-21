@@ -167,7 +167,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
    - Go to the [CertBot](https://certbot.eff.org/instructions) website and follow their guide to navigate through the instructions. Follow the steps to select your platform (Windows / Linux, etc.) and download and install it.
 
 2. **Create `ssl` folder**:
-   - After the installation, you will be provided with several files named (`cert1.pem`, `chain1.pem`, `privkey1.pem`). Create a folder in your client directory named "ssl" and Then, copy these files into the "ssl" folder.
+   - After the installation, you will be provided with several files named (`cert1.pem`, `chain1.pem`, `privkey1.pem`). Create a folder in your `web/server` directory named "ssl" and Then, copy these files into the "ssl" folder.
 ```plaintext
    📂server
       📂ssl               # create this folder.
@@ -239,7 +239,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - Go to the [CertBot](https://certbot.eff.org/instructions) website and follow their guide to navigate through the instructions. Follow the steps to select your platform (Windows / Linux, etc.) and download and install it.
 
 2. **Create `ssl` folder**:
-   - After the installation, you will be provided with several files named (`cert1.pem`, `chain1.pem`, `privkey1.pem`). Create a folder in your client directory named "ssl" and Then, copy these files into the "ssl" folder.
+   - After the installation, you will be provided with several files named (`cert1.pem`, `chain1.pem`, `privkey1.pem`). Create a folder in your `web/client` directory named "ssl" and Then, copy these files into the "ssl" folder.
 ```plaintext
    📂client
       📂ssl               # create this folder.
