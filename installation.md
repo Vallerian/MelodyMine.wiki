@@ -202,7 +202,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
    - Finally, you can start the WebSocket server by running the following command:
 
      ```bash
-     npm start
+     npm run ssl
      ```
 
 
