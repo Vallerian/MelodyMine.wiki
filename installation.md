@@ -171,9 +171,9 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
 ```plaintext
    📂server
       📂ssl               # create this folder.
-         📝cert1.pem
-         📝chain1.pem
-         📝privkey1.pem
+         📝cert.pem
+         📝chain.pem
+         📝privkey.pem
 ```
 
 ## Step 6: Install Dependencies and Run Server
@@ -243,9 +243,9 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
 ```plaintext
    📂client
       📂ssl               # create this folder.
-         📝cert1.pem
-         📝chain1.pem
-         📝privkey1.pem
+         📝cert.pem
+         📝chain.pem
+         📝privkey.pem
 ```
 
 
