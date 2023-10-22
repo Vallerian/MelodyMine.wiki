@@ -156,7 +156,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
      ```plaintext
      DATABASE_URL=mysql://root:@localhost:3306/melody            # Enter your MySQL database URL here. 🗄️
      PORT=4000                    # This is the server port, defaulting to 4000 (optional). 🌐
-     SSL=                         # If your use self SSL without use Apache or Nginx. 🔐
+     SSL=                         # If your use self SSL without use Apache or Nginx (Boolean: Empty=false or true). 🔐
      WEBSOCKET_PLUGIN_AUTH_KEY=    # Set this value to match the key configured in your plugin. 🔑
      WEBSOCKET_WEB_AUTH_KEY=       # This key is used on the client-side; ensure it matches your configuration. Do not share it with others. 🔐
      ```
