@@ -233,7 +233,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
 
      - Format the ICE_SERVERS section as a JSON string. For example, if you want to use Metered's ICE servers, create an account on the [Metered website](https://www.metered.ca/), obtain your ICE server details, and fill them in the ICE_SERVERS section. If you prefer to set up your own ICE servers, follow [this guide](https://medium.com/av-transcode/what-is-webrtc-and-how-to-setup-stun-turn-server-for-webrtc-communication-63314728b9d0) to create and format your ICE server details as a JSON string for ICE_SERVERS. 🧊
 
-## Step 4: Install SSL (If your Install in Websocket Guide Just do (2. Create `ssl` Folder) ).
+## Step 4: Install SSL (If your Install in Websocket Guide Just do `2. Create ssl Folder`).
 
 1. **Download CertBot**:
    - Go to the [CertBot](https://certbot.eff.org/instructions) website and follow their guide to navigate through the instructions. Follow the steps to select your platform (Windows / Linux, etc.) and download and install it.
