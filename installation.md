@@ -154,7 +154,7 @@ To set up the WebSocket server for your Minecraft plugin, follow these steps:
    - Open the '.env' file with a text editor and fill it in with the following information:
 
      ```plaintext
-     DATABASE_URL=mysql://`username`:`password`@`hostname`:`port`/`database_name`           # Enter your MySQL database URL here. 🗄️
+     DATABASE_URL=mysql://root:@localhost:3306/melody # Enter your MySQL database URL here (mysql://username:password@hostname:port/database_name). 🗄️
      PORT=4000                    # This is the server port, defaulting to 4000 (optional). 🌐
      SSL=                         # If your use self SSL without use Apache or Nginx (Boolean: Empty=false or true). 🔐
      WEBSOCKET_PLUGIN_AUTH_KEY=    # Set this value to match the key configured in your plugin. 🔑
@@ -223,7 +223,7 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
    - Open the newly created `.env` file and enter the following data:
 
      ```plaintext
-     DATABASE_URL=mysql://root:@localhost:3306/melody          # Your MySQL database URL. 📝
+DATABASE_URL=mysql://root:@localhost:3306/melody # Enter your MySQL database URL here (mysql://username:password@hostname:port/database_name). 📝
      NEXTAUTH_SECRET=       # Generate a secret key for NextAuth (keep it private). 🔐
      NEXTAUTH_URL=          # Your website's URL. 🌐
      WEBSOCKET_URL=         # The URL of your WebSocket server. 🚀
