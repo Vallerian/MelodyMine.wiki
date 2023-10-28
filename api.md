@@ -59,7 +59,7 @@ This event occurs before a player is unmuted.
 
 This event occurs after a player is unmuted.
 
-### PreSendQRCodeEvent 📨
+### PreSendQRCodeEvent 📆
 
 This event is triggered before sending a QRCode to a player.
 - `(Event Cancellable)`
@@ -68,7 +68,7 @@ This event is triggered before sending a QRCode to a player.
 
 This event is triggered after sending a QRCode to a player.
 
-### PreEnableVoiceEvent 🗣️
+### PreEnableVoiceEvent 🪪
 
 This event is triggered before enabling voice for two players.
 - `(Event Cancellable)`
@@ -86,14 +86,42 @@ This event is triggered before disabling voice for two players.
 
 This event is triggered after disabling voice for two players.
 
-### PreSetVolumeEvent 🎚
+### PreSetVolumeEvent 🎛
 
 This event is triggered before setting the volume for player to another player.
 - `(Event Cancellable)`
 
-### PostSetVolumeEvent 🎚
+### PostSetVolumeEvent 🎙
 
 This event is triggered after setting the volume for two players.
+
+
+### PlayerChangeControlWebEvent 🌐
+
+This event is triggered when a player mutes or deafens themselves on the website.
+
+
+### PrePlayerSetSelfMuteEvent 🚧
+
+This event occurs before a player mutes or unmutes themselves in the Minecraft server.
+- `(Event Cancellable)`
+
+
+### PostPlayerSetSelfMuteEvent 🏁
+
+This event occurs after a player mutes or unmutes themselves in the Minecraft server.
+
+
+### PrePlayerSetDeafenEvent 🔈
+
+This event occurs before a player deafens or undeafens themselves in the Minecraft server.
+- `(Event Cancellable)`
+
+
+### PostPlayerSetDeafenEvent 🔇
+
+This event occurs after a player deafens or undeafens themselves in the Minecraft server.
+
 
 ## MelodyManager Methods
 
@@ -110,6 +138,8 @@ The following methods are available in the `MelodyManager` class that you can us
 - `enableVoice` 🎤 : Send Player data to website for enable voice connection between two player.
 - `disableVoice` 🔕: Send Player data to website for disable voice connection between two player.
 - `setVolume` 🎚: Set volume for player to another player.
+- `setPlayerSelfMute` ⌚️: Used for muting a player on the website.
+- `setPlayerDeafen` 💡: Used for deafening a player on the website.
 
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
