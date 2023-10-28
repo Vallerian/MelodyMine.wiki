@@ -28,7 +28,7 @@
   - 🔧 **Description**: Used to toggle website message logs.
   - 🔑 **Permission**: [melodymine.toggle]
 
-- **/melodymine control** 🔔
+- **/melodymine control** 🔒
   - 🔧 **Description**: player can change mute / deafen in website.
   - 🔑 **Permission**: [melodymine.control]
 
