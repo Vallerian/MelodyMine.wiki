@@ -45,6 +45,7 @@ placeholder-mute-false: "Unmute"
 
 ### **%melodymine_self_mute%**
    - This placeholder indicates whether a player has self-muted or not, and you can customize the message in the config.yml.🤐
+   - `You can also show custom data from the config.yml file.` 
 ```yaml
 placeholder-self-mute: "Mute"
 placeholder-self-unmute: "unMute"
@@ -52,6 +53,7 @@ placeholder-self-unmute: "unMute"
 
 ### **%melodymine_deafen%**
    - This placeholder indicates whether a player has self-deafened or not, and you can customize the message in the config.yml. 🙉
+   - `You can also show custom data from the config.yml file.` 
 ```yaml
 placeholder-self-deafen: "Deafen"
 placeholder-self-undeafen: "UnDeafen"
