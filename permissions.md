@@ -45,7 +45,11 @@
   - 🔒 **Description**: Allows ignoring forced voice joins.
   - 🔑 **Default**: false
 
-- **melodymine.qrcode** ⚙️
+- **melodymine.qrcode** 🏁
   - 🔒 **Description**: players can use `/melodymine start qrcode` command.
+  - 🔑 **Default**: true
+
+- **melodymine.control** 🚧
+  - 🔒 **This permission is required for accessing the /melodymine control command and using shortcuts.
   - 🔑 **Default**: true
   
