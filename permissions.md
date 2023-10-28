@@ -50,6 +50,6 @@
   - 🔑 **Default**: true
 
 - **melodymine.control** 🚧
-  - 🔒 **This permission is required for accessing the `/melodymine control` command and using shortcuts.
+  - 🔒 **This permission is required for accessing the `/melodymine control` command and using shortcuts (Shift + F).
   - 🔑 **Default**: true
   
