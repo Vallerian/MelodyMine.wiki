@@ -43,4 +43,22 @@ placeholder-mute-false: "Unmute"
    - Shows the player's status. If the player is muted, it will show "mute." If the player's voice is active, it will show "active." If the player is inactive, it will show "inactive." 🎙️
 
 
+### **%melodymine_self_mute%**
+   - This placeholder indicates whether a player has self-muted or not, and you can customize the message in the config.yml.🤐
+```yaml
+placeholder-self-mute: "Mute"
+placeholder-self-unmute: "unMute"
+```
+
+### **%melodymine_deafen%**
+   - This placeholder indicates whether a player has self-deafened or not, and you can customize the message in the config.yml. 🙉
+```yaml
+placeholder-self-deafen: "Deafen"
+placeholder-self-undeafen: "UnDeafen"
+```
+
+### **%melodymine_control%**
+   - This placeholder reveals the current control state of the player, whether they are muted, unmuted, deafened, or undeafened. 🎚️
+
+
 **These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.**
