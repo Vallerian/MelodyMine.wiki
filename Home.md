@@ -9,7 +9,7 @@ Welcome to the MelodyMine Wiki! This is your one-stop resource to get started wi
 - [**Commands**](https://github.com/vallerian/MelodyMine/wiki/Commands): Explore the list of available commands.
 - [**Permissions**](https://github.com/vallerian/MelodyMine/wiki/Permissions): Find information about permissions.
 - [**Placeholders**](https://github.com/vallerian/MelodyMine/wiki/Placeholders): Discover placeholder details.
-- [**API Documentation**](https://github.com/vallerian/MelodyMine/wiki/API-Documentation): Dive into the API documentation for developers.
+- [**API Documentation**](https://github.com/vallerian/MelodyMine/wiki/api): Dive into the API documentation for developers.
 
 ## Start Enhancing Your Minecraft Server Today! 🎮✨
 
