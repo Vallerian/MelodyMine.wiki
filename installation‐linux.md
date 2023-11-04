@@ -223,7 +223,6 @@
 
 ```jsx
 <VirtualHost *:80>
-
   ProxyPreserveHost On
   ProxyRequests Off
   ServerName melodymine.taher7.ir
