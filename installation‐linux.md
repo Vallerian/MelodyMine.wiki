@@ -55,7 +55,96 @@
 10. **Optional Configurations** 🛠️
     - Most of the other configuration parameters are optional and can be left as is. However, you can modify them according to your needs.
     ```yaml
-    # 🛠️ others configs
+# distance that players can hear each other.
+hear-distance: 32
+
+# update player distance time (as Long)
+update-distance-time: 10 # must be Long (10L = 0.5s, 20L = 1s,...)
+
+# increase & decrease sound in hear-distance.
+hear-lazy: true
+
+# users must be online in website and active voice chat.
+force-voice: false
+
+# shortcut for toggle self mute in website (Shift + F)
+mute-toggle-shortcut: true
+
+# ----- Message configs -----
+
+# main plugin prefix.
+prefix: "<gradient:#FFF4E4:#DDB216>MelodyMine</gradient> <#FFF4E4><bold>|</bold> <text>"
+text: "<gradient:#F04FE7:#FFF4E4>"
+text_hover: "<gradient:#F04FE7:#DDB216>"
+count_color: "<#DDB216>"
+
+# open website link message.
+website-message: "Click to open website and start voice chat."
+
+# Logger messages | placeholder {PLAYER}
+website-join-logger: "{PLAYER} has join the website."
+website-leave-logger: "{PLAYER} has left the website."
+website-start-voice-logger: "{PLAYER} has start voice."
+website-end-voice-logger: "{PLAYER} has end voice."
+
+# Commands description message
+reload-description: "Reload all configuration file."
+adminmode-description: "Conversation with players in voice."
+start-description: "Get link to start voice chat."
+mute-description: "Mute player in voice chat."
+unmute-description: "Unmute player in voice chat."
+toggle-description: "toggle join & leave voice logs"
+control-description: "Mute / Deafen Yourself in website."
+call-description: "Call to Another Player"
+
+
+# Placeholder Messages
+placeholder-web-online-true: "Online"
+placeholder-web-online-false: "Offline"
+placeholder-voice-active-true: "Active"
+placeholder-voice-active-false: "Inactive"
+placeholder-adminmode-true: "On"
+placeholder-adminmode-false: "Off"
+placeholder-mute-true: "Server Mute"
+placeholder-mute-false: "Server Unmute"
+placeholder-self-mute: "Mute"
+placeholder-self-unmute: "unMute"
+placeholder-self-deafen: "Deafen"
+placeholder-self-undeafen: "UnDeafen"
+
+
+# website status messages, placeholders {PLAYER}
+
+# join website
+join-website-message: "You have connected to the website."
+join-website-message-type: "message" # message or actionbar
+
+# leave website
+leave-website-message: "You have disconnected from the website."
+leave-website-message-type: "message" # message or actionbar
+
+# start voice
+start-voice-message: "You have start the voice chat."
+start-voice-message-type: "message" # message or actionbar
+
+# end voice
+end-voice-message: "You have end the voice chat."
+end-voice-message-type: "message" # message or actionbar
+
+
+# force voice title
+force-voice-title: true
+force-voice-title-message: "<text_hover>Force Voice"
+force-voice-subtitle-message: "<text>do <u>/melodymine start link</u> to start"
+
+# control messages
+mute-toggle-message: "<prefix>You have Mute from website."
+unmute-toggle-message: "<prefix>You have unMute from website."
+deafen-toggle-message: "<prefix>You have Deafen from website."
+un-deafen-toggle-message: "<prefix>You have unDeafen from website."
+
+
+
     ```
 
 11. **Complete the Plugin Installation** 🎉
