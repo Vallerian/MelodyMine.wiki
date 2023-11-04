@@ -424,5 +424,3 @@ sudo service apache2 restart
 17. **Enjoy MelodyMine** 🚀
 
 🎮 Now, when players enter the domains via HTTPS, they should be able to access MelodyMine. Enjoy web-based Minecraft communication with MelodyMine!
-vbnet
-Cop
