@@ -221,7 +221,7 @@
 *melodymine.conf:* 📂
 
 
-```config
+```properties
 <VirtualHost *:80>
   ProxyPreserveHost On
   ProxyRequests Off
@@ -262,7 +262,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
 *melodymine-le-ssl.conf:* 📂
 
-```html
+```properties
 # website NextJS clinet config (https) SSL
 
 <IfModule mod_ssl.c>
