@@ -1,1 +1,243 @@
-soon...
+# 🚀 MelodyMine Linux Installation Guide
+
+🔔 **Note:** All three parts of MelodyMine (Plugin, WebSocket Server, Next.js Server) need to be hosted on the same VPS.
+
+## Plugin Installation
+
+1. **Download the Plugin** ⬇️
+   - First, download the latest version of the plugin from [GitHub here](https://github.com/Vallerian/MelodyMine).
+
+2. **Place in "plugins" Folder** 📂
+   - 📥 Once the plugin is downloaded, place it in the "plugins" folder of your Minecraft server.
+
+3. **Start Your Server** 🚀
+   - Start your server to allow the plugin files to be generated.
+
+4. **Configure "config.yml"** 🛠️
+   - 📂 After the server folder "MelodMine" is created, navigate inside it and open the "config.yml" file.
+
+5. **Configure Database Settings** 📊
+   - In the configuration file, you'll find a section for the database settings. It should look like this:
+     ```yaml
+     database:
+       host: "localhost"
+       port: "3306"
+       user: 'root'
+       password: ''
+       database_name: 'melody'
+     ```
+     - 📝 Note: If you intend to use AuthMe for authentication, both AuthMe and MelodyMine should share the same database.
+
+6. **Unique Server Name** 🏰
+   - In the configuration file, find the "server" section. The "server" name should be unique, especially if you plan to use MelodyMine with different game modes. For example:
+     ```yaml
+     server: "Lobby" # must be unique!
+     ```
+
+7. **Set Website URL** 🌐
+   - Next, in the configuration file, find the "website" section. You should set the complete URL of your Next.js server as it will be accessed from the browser. For example:
+     ```yaml
+     website: "http://localhost:3000"
+     ```
+
+8. **Configure WebSocket URL** 🌐
+   - In the "websocket-url" section, provide the URL for your WebSocket server. If you're using Apache or Nginx, you can set this value to "http://localhost:4000". The port for the WebSocket server should match the one set in the ".env" file in the "server" folder. For example:
+     ```yaml
+     websocket-url: "http://localhost:4000"
+     ```
+
+9. **Generate WebSocket Auth Key** 🔒
+   - In the "websocket-auth-key" section, generate a random string to be used as a security key. Only you should know this key. After generating it, set it as the value for WEBSOCKET_PLUGIN_AUTH_KEY in the ".env" file within the "server" folder. For example:
+     ```yaml
+     websocket-auth-key: "some-random-string"
+     ```
+
+10. **Optional Configurations** 🛠️
+    - Most of the other configuration parameters are optional and can be left as is. However, you can modify them according to your needs.
+    ```yaml
+    # 🛠️ others configs
+    ```
+
+11. **Complete the Plugin Installation** 🎉
+    - This completes the first part of the installation process (Plugin). Please proceed to the next stages.
+
+---
+
+## WebSocket Server Installation
+
+1. **Clone the Repository** 📥
+    - To begin the WebSocket Server installation, navigate to the root directory of your VPS by entering / and execute the following command to clone the MelodyMine repository:
+    ```bash
+    git clone https://github.com/Vallerian/MelodyMine.git
+    ```
+
+2. **Enter the "web" Folder** 📂
+    - After downloading the repository, you'll find a directory named "MelodyMine." Inside this directory, you will need to keep only the contents of the "web" folder, and you can delete the rest.
+
+3. **Navigate to the "server" Folder** 📂
+    - Now, enter the "web" folder. Inside this folder, you will see two additional folders, "client" and "server." The "client" folder represents the Next.js server for players in their browsers, and the "server" folder is where the WebSocket backend operates. We will first set up the WebSocket server, so navigate into the "server" folder.
+
+4. **Ensure Node.js Installation** 📂
+    - Before installing the WebSocket server, make sure you have the latest version of Node.js installed on your VPS. You can download it from [Node.js](https://nodejs.org/).
+
+5. **Configure ".env" File** 🛠️
+    - Once you have confirmed that Node.js is installed, create a file in the "server" folder named ".env." This file will hold all the server-specific configuration data.
+    - Within the ".env" file, add the following items:
+    ```plaintext
+    DATABASE_URL=mysql://root:@localhost:3306/melody
+    PORT=4000
+    SSL= 
+    WEBSOCKET_PLUGIN_AUTH_KEY=
+    WEBSOCKET_WEB_AUTH_KEY=    
+    ```
+    - 📝 The "DATABASE_URL" item represents the URL to your database. It should match the database configuration you set in the "config.yml" file, following this pattern: `mysql://username:password@hostname:port/database_name`. Note that the password you set should only contain alphanumeric characters and should not include special characters like @#~ and others.
+
+6. **Set Up SSL (Optional)** 🔒
+    - The "SSL=" item is set to off by default. This is because MelodyMine is typically used with Apache or Nginx, which handle SSL. If you intend to use SSL within MelodyMine directly, set it to "SSL=true."
+    - If you choose to enable SSL, you should create a folder named "ssl" within the "server" folder and place the SSL-related files, such as "cert.pem," "chain.pem," and "privkey.pem," within it.
+    ```plaintext
+    📂server
+       📂ssl               # create this folder.
+          📝cert.pem
+          📝chain.pem
+          📝privkey.pem
+    ```
+
+7. **Configure WebSocket Auth Key** 🔒
+    - The "WEBSOCKET_WEB_AUTH_KEY=" should be set to the same value you assigned to the "websocket-auth-key" in the "config.yml" file.
+    - The "WEBSOCKET_WEB_AUTH_KEY=" should be set to a random string, ensuring it remains confidential and is not shared with anyone else. You will add this value to the ".env" file in the "client" folder during the Next.js server installation.
+
+8. **Create a Screen Session** 📺
+    - With the ".env" file configured, make sure you are inside the "server" directory and create a screen session using the "screen" command.
+    ```bash
+    screen -R melody-server
+    ```
+
+9. **Install Dependencies** ⚙️
+    - Before running the WebSocket server, execute the following command to install all the necessary dependencies:
+    ```bash
+    npm i
+    ```
+
+10. **Generate Prisma Database** 📊
+    - After the dependencies are installed, generate the Prisma database by running:
+    ```bash
+    npx prisma generate
+    ```
+
+11. **Start WebSocket Server** 🚀
+    - Finally, start the WebSocket server by running:
+    ```bash
+    npm start
+    ```
+    - This will launch the WebSocket server. Ensure that you keep this terminal screen running.
+
+12. **WebSocket Server Installed** 🎉
+    - The WebSocket server is now fully installed.
+
+---
+
+## Next.js Server (Client) Installation
+
+1. **Configure ".env" File** 🛠️
+    - Next, you will proceed to the installation of the Next.js server (client). Please navigate to the "MelodyMine/web/client" directory and create another ".env" file to store configuration items.
+    - Add the following items to the ".env" file:
+    ```plaintext
+    DATABASE_URL=mysql://root:@localhost:3306/melody
+    NEXTAUTH_SECRET=
+    NEXTAUTH_URL=
+    WEBSOCKET_URL=
+    WEBSOCKET_KEY=
+    ```
+    - The first item, DATABASE_URL, is the URL of your database, following the format `mysql://username:password@hostname:port/database_name`. Please make sure that the password you provide contains only alphanumeric characters and doesn't include special characters like @#~ or others.
+
+2. **Set NextAuth Secret** 🔒
+    - The second item, NEXTAUTH_SECRET=, should be set to a random string, and it should remain confidential. Don't share it with anyone else.
+
+3. **Specify NextAuth URL** 🌐
+    - The next item, NEXTAUTH_URL=, is the full URL of your website, which players will access from their web browsers, e.g., `https://melodymine.taher.ir`.
+
+4. **Define WebSocket URL** 🌐
+    - The following item, WEBSOCKET_URL=, specifies the URL of your WebSocket server, for example, `https://app.taher7.ir`. This is the WebSocket server URL for the MelodyMine demo.
+
+5. **Set WebSocket Key** 🔒
+    - The last item, WEBSOCKET_KEY=, is the same value you assigned to "WEBSOCKET_WEB_AUTH_KEY" in the ".env" file of the WebSocket server. It should be a random string.
+
+6. **Update "config.ts"** 📂
+    - After completing these items, go to the "MelodyMine/web/client/src" directory, and open the "config.ts" file. Inside this file, you'll find two values, "contactUsLink" and "serverIp." The "contactUsLink" is a link for contacting you, which could be a link to your Discord server. The "serverIp" is the IP address of your Minecraft server, which players will use to connect. Update these values accordingly.
+
+7. **Create a Screen Session** 📺
+    - Now, create another screen session, navigate to the "/MelodyMine/web/client" directory, and run the following command to install all the necessary dependencies:
+    ```bash
+    screen -R melody-client
+    ```
+    ```bash
+    npm i
+    ```
+
+8. **Generate Prisma Database** 📊
+    - After installing the dependencies, generate the Prisma database by executing:
+    ```bash
+    npx prisma generate
+    ```
+
+9. **Build the Next.js Project** 🛠️
+    - Finally, build the Next.js project with the following command, which may take a few moments:
+    ```bash
+    npm run build
+    ```
+
+10. **Run the Server** 🚀
+    - With the project built, you have two options to run your server. First, you can run it on your local machine or host it using Apache or Nginx to handle redirection for players to your local server. To run it locally, use the following command:
+    ```bash
+    npm start
+    ```
+
+11. **Run with SSL (Optional)** 🔒
+    - For the second option, to run it with SSL and without using Apache or Nginx, create an "ssl" folder inside the "client" directory and place SSL-related files (such as "cert.pem," "chain.pem," and "privkey.pem") in this folder:
+    ```plaintext
+    📂server
+       📂ssl               # create this folder.
+          📝cert.pem
+          📝chain.pem
+          📝privkey.pem
+    ```
+
+12. **Start the Server with SSL** 🚀
+    - After setting up the SSL folder, use the following command to run the server with SSL:
+    ```bash
+    npm run ssl
+    ```
+
+13. **Installation Completed** 🎉
+    - All the necessary installation steps for MelodyMine are now complete. At this point, you should have your server up and running. Keep in mind that using SSL and configuring Apache or Nginx is recommended for a production environment.
+
+14. **Configure Apache Virtual Hosts** 🌐
+    - For SSL setup, you can use [CertBot](https://certbot.eff.org/instructions), and for Apache, you can follow the [Apache installation guide](https://ubuntu.com/tutorials/install-and-configure-apache#1-overview) for your Linux distribution.
+
+15. **Restart Apache** 🔄
+    - After completing the SSL and Apache/Nginx setup, configure your Apache virtual hosts. Below are configurations for your "melodymine.conf" and "melodymine-le-ssl.conf" files. Update the "ServerName" and server details accordingly.
+
+*melodymine.conf:* 📂
+
+```plaintext
+# ....
+```
+*melodymine-le-ssl.conf:* 📂
+
+```plaintext
+# ....
+```
+
+1. **Access MelodyMine** 📝
+
+After configuring these files, restart the Apache service with the following command:
+```bash
+sudo service apache2 restart
+```
+
+2. **Enjoy MelodyMine** 🚀
+
+🎮 Now, when players enter the domains via HTTPS, they should be able to access MelodyMine. Enjoy web-based Minecraft communication with MelodyMine!
+vbnet
+Cop
