@@ -220,13 +220,103 @@
 
 *melodymine.conf:* 📂
 
-```plaintext
-# ....
+
+```lombok.config
+<VirtualHost *:80>
+
+  ProxyPreserveHost On
+  ProxyRequests Off
+  ServerName melodymine.taher7.ir
+
+  ProxyPass / http://localhost:3000/
+  ProxyPassReverse / http://localhost:3000/
+
+RewriteEngine on
+RewriteCond %{SERVER_NAME} =melodymine.taher7.ir
+RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+</VirtualHost>
+
+<VirtualHost *:80>
+  ProxyPreserveHost On
+  ProxyRequests Off
+  ServerName app.taher7.ir
+  ServerAlias app.tahermoradi.ir
+
+  # allow for upgrading to websockets
+  RewriteEngine On
+  RewriteCond %{HTTP:Upgrade} =websocket [NC]
+  RewriteRule /(.*)           ws://localhost:4000/$1 [P,L]
+  RewriteCond %{HTTP:Upgrade} !=websocket [NC]
+  RewriteRule /(.*)           http://localhost:4000/$1 [P,L]
+
+  ProxyPass / http://localhost:4000/
+  ProxyPassReverse / http://localhost:4000/
+  
+  ProxyPass "/melodymine" "ws://localhost:4000/melodymine"
+  ProxyPassReverse "/melodymine" "ws://localhost:4000/melodymine"
+
+RewriteEngine on
+RewriteCond %{SERVER_NAME} =app.taher7.ir
+RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
+</VirtualHost>
 ```
+
 *melodymine-le-ssl.conf:* 📂
 
-```plaintext
-# ....
+```lombok.config
+# website NextJS clinet config (https) SSL
+
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+
+  ProxyPreserveHost On
+  ProxyRequests Off
+  ServerName melodymine.taher7.ir
+
+  # allow for upgrading to websockets
+  RewriteEngine On
+  RewriteCond %{HTTP:Upgrade} =websocket [NC]
+  RewriteRule /(.*)           ws://localhost:4000/$1 [P,L]
+  RewriteCond %{HTTP:Upgrade} !=websocket [NC]
+  RewriteRule /(.*)           http://localhost:4000/$1 [P,L]
+
+  ProxyPass / http://localhost:4000/
+  ProxyPassReverse / http://localhost:4000/
+
+SSLCertificateFile /etc/letsencrypt/live/melodymine.taher7.ir/fullchain.pem
+SSLCertificateKeyFile /etc/letsencrypt/live/melodymine.taher7.ir/privkey.pem
+Include /etc/letsencrypt/options-ssl-apache.conf
+</VirtualHost>
+</IfModule>
+
+
+# Websocket server config (https) SSL 
+<IfModule mod_ssl.c>
+<VirtualHost *:443>
+  RewriteEngine On
+  ProxyPreserveHost On
+  ProxyRequests Off
+  
+  ServerName app.taher7.ir
+  
+  # allow for upgrading to websockets
+  RewriteEngine On
+  RewriteCond %{HTTP:Upgrade} =websocket [NC]
+  RewriteRule /(.*)           ws://localhost:4000/$1 [P,L]
+  RewriteCond %{HTTP:Upgrade} !=websocket [NC]
+  RewriteRule /(.*)           http://localhost:4000/$1 [P,L]
+
+  ProxyPass / http://localhost:4000/
+  ProxyPassReverse / http://localhost:4000/
+  
+  ProxyPass "/melodymine" "ws://localhost:4000/melodymine"
+  ProxyPassReverse "/melodymine" "ws://localhost:4000/melodymine"
+
+SSLCertificateFile /etc/letsencrypt/live/app.taher7.ir/fullchain.pem
+SSLCertificateKeyFile /etc/letsencrypt/live/app.taher7.ir/privkey.pem
+Include /etc/letsencrypt/options-ssl-apache.conf
+</VirtualHost>
+</IfModule>
 ```
 
 16. **Access MelodyMine** 📝
