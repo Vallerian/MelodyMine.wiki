@@ -221,7 +221,7 @@
 *melodymine.conf:* 📂
 
 
-```lombok.config
+```properties
 <VirtualHost *:80>
 
   ProxyPreserveHost On
@@ -263,7 +263,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
 *melodymine-le-ssl.conf:* 📂
 
-```lombok.config
+```properties
 # website NextJS clinet config (https) SSL
 
 <IfModule mod_ssl.c>
