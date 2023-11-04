@@ -360,7 +360,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 *melodymine-le-ssl.conf:* 📂
 
 ```properties
-# website NextJS clinet config (https) SSL
+# website NextJS client config (https) SSL
 
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
