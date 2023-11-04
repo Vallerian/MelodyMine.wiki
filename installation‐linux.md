@@ -83,7 +83,7 @@
 5. **Configure ".env" File** 🛠️
     - Once you have confirmed that Node.js is installed, create a file in the "server" folder named ".env." This file will hold all the server-specific configuration data.
     - Within the ".env" file, add the following items:
-    ```plaintext
+    ```properties
     DATABASE_URL=mysql://root:@localhost:3306/melody
     PORT=4000
     SSL= 
@@ -95,7 +95,7 @@
 6. **Set Up SSL (Optional)** 🔒
     - The "SSL=" item is set to off by default. This is because MelodyMine is typically used with Apache or Nginx, which handle SSL. If you intend to use SSL within MelodyMine directly, set it to "SSL=true."
     - If you choose to enable SSL, you should create a folder named "ssl" within the "server" folder and place the SSL-related files, such as "cert.pem," "chain.pem," and "privkey.pem," within it.
-    ```plaintext
+    ```properties
     📂server
        📂ssl               # create this folder.
           📝cert.pem
@@ -142,7 +142,7 @@
 1. **Configure ".env" File** 🛠️
     - Next, you will proceed to the installation of the Next.js server (client). Please navigate to the "MelodyMine/web/client" directory and create another ".env" file to store configuration items.
     - Add the following items to the ".env" file:
-    ```plaintext
+    ```properties
     DATABASE_URL=mysql://root:@localhost:3306/melody
     NEXTAUTH_SECRET=
     NEXTAUTH_URL=
@@ -195,7 +195,7 @@
 
 11. **Run with SSL (Optional)** 🔒
     - For the second option, to run it with SSL and without using Apache or Nginx, create an "ssl" folder inside the "client" directory and place SSL-related files (such as "cert.pem," "chain.pem," and "privkey.pem") in this folder:
-    ```plaintext
+    ```properties
     📂server
        📂ssl               # create this folder.
           📝cert.pem
