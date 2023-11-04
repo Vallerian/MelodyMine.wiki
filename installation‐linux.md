@@ -302,7 +302,17 @@ un-deafen-toggle-message: "<prefix>You have unDeafen from website."
     - All the necessary installation steps for MelodyMine are now complete. At this point, you should have your server up and running. Keep in mind that using SSL and configuring Apache or Nginx is recommended for a production environment.
 
 14. **Configure Apache Virtual Hosts** 🌐
-    - For SSL setup, you can use [CertBot](https://certbot.eff.org/instructions), and for Apache, you can follow the [Apache installation guide](https://ubuntu.com/tutorials/install-and-configure-apache#1-overview) for your Linux distribution.
+    - For SSL setup, you can use [CertBot](https://certbot.eff.org/instructions), and for Apache, you can follow the [Apache installation guide](https://ubuntu.com/tutorials/install-and-configure-apache#1-overview) for your Linux distribution. and then run this commands.
+
+```bash
+sudo a2enmod ssl
+sudo a2enmod proxy
+sudo a2enmod proxy_balancer
+sudo a2enmod proxy_http
+sudo a2enmod rewrite
+sudo systemctl restart apache2
+```
+
 
 15. **Restart Apache** 🔄
     - After completing the SSL and Apache/Nginx setup, configure your Apache virtual hosts. Below are configurations for your "melodymine.conf" and "melodymine-le-ssl.conf" files. Update the "ServerName" and server details accordingly.
