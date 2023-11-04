@@ -55,7 +55,7 @@
 10. **Optional Configurations** 🛠️
     - Most of the other configuration parameters are optional and can be left as is. However, you can modify them according to your needs.
 
-    ```yaml
+```yaml
     # distance that players can hear each other.
 hear-distance: 32
 
@@ -143,8 +143,7 @@ mute-toggle-message: "<prefix>You have Mute from website."
 unmute-toggle-message: "<prefix>You have unMute from website."
 deafen-toggle-message: "<prefix>You have Deafen from website."
 un-deafen-toggle-message: "<prefix>You have unDeafen from website."
-
-     ```
+```
 
 11. **Complete the Plugin Installation** 🎉
     - This completes the first part of the installation process (Plugin). Please proceed to the next stages.
