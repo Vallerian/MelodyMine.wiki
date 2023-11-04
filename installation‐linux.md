@@ -238,8 +238,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 <VirtualHost *:80>
   ProxyPreserveHost On
   ProxyRequests Off
-  ServerName app.taher7.ir
-  ServerAlias app.tahermoradi.ir
+  ServerName app.taher7.ir # change to your domain.
 
   # allow for upgrading to websockets
   RewriteEngine On
@@ -255,7 +254,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
   ProxyPassReverse "/melodymine" "ws://localhost:4000/melodymine"
 
 RewriteEngine on
-RewriteCond %{SERVER_NAME} =app.taher7.ir
+RewriteCond %{SERVER_NAME} =app.taher7.ir # change to your domain.
 RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 </VirtualHost>
 ```
@@ -270,7 +269,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
   ProxyPreserveHost On
   ProxyRequests Off
-  ServerName melodymine.taher7.ir
+  ServerName melodymine.taher7.ir # change to your domain.
 
   # allow for upgrading to websockets
   RewriteEngine On
@@ -282,8 +281,8 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
   ProxyPass / http://localhost:4000/
   ProxyPassReverse / http://localhost:4000/
 
-SSLCertificateFile /etc/letsencrypt/live/melodymine.taher7.ir/fullchain.pem
-SSLCertificateKeyFile /etc/letsencrypt/live/melodymine.taher7.ir/privkey.pem
+SSLCertificateFile /etc/letsencrypt/live/melodymine.taher7.ir/fullchain.pem # change to your domain.
+SSLCertificateKeyFile /etc/letsencrypt/live/melodymine.taher7.ir/privkey.pem # change to your domain.
 Include /etc/letsencrypt/options-ssl-apache.conf
 </VirtualHost>
 </IfModule>
@@ -296,7 +295,7 @@ Include /etc/letsencrypt/options-ssl-apache.conf
   ProxyPreserveHost On
   ProxyRequests Off
   
-  ServerName app.taher7.ir
+  ServerName app.taher7.ir # change to your domain.
   
   # allow for upgrading to websockets
   RewriteEngine On
@@ -311,8 +310,8 @@ Include /etc/letsencrypt/options-ssl-apache.conf
   ProxyPass "/melodymine" "ws://localhost:4000/melodymine"
   ProxyPassReverse "/melodymine" "ws://localhost:4000/melodymine"
 
-SSLCertificateFile /etc/letsencrypt/live/app.taher7.ir/fullchain.pem
-SSLCertificateKeyFile /etc/letsencrypt/live/app.taher7.ir/privkey.pem
+SSLCertificateFile /etc/letsencrypt/live/app.taher7.ir/fullchain.pem # change to your domain.
+SSLCertificateKeyFile /etc/letsencrypt/live/app.taher7.ir/privkey.pem # change to your domain.
 Include /etc/letsencrypt/options-ssl-apache.conf
 </VirtualHost>
 </IfModule>
