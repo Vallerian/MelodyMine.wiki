@@ -221,7 +221,7 @@
 *melodymine.conf:* 📂
 
 
-```jsx
+```lombok
 <VirtualHost *:80>
   ProxyPreserveHost On
   ProxyRequests Off
