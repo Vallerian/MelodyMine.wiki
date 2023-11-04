@@ -56,7 +56,7 @@
     - Most of the other configuration parameters are optional and can be left as is. However, you can modify them according to your needs.
 
     ```yaml
-# distance that players can hear each other.
+    # distance that players can hear each other.
 hear-distance: 32
 
 # update player distance time (as Long)
