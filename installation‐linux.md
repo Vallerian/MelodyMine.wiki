@@ -221,7 +221,7 @@
 *melodymine.conf:* 📂
 
 
-```properties
+```jsx
 <VirtualHost *:80>
 
   ProxyPreserveHost On
