@@ -56,7 +56,7 @@
     - Most of the other configuration parameters are optional and can be left as is. However, you can modify them according to your needs.
 
 ```yaml
-    # distance that players can hear each other.
+# distance that players can hear each other.
 hear-distance: 32
 
 # update player distance time (as Long)
@@ -71,13 +71,18 @@ force-voice: false
 # shortcut for toggle self mute in website (Shift + F)
 mute-toggle-shortcut: true
 
+# call configs
+call-pending-time: 600 # must be Long (10L = 0.5s, 20L = 1s,...)
+
 # ----- Message configs -----
 
 # main plugin prefix.
-prefix: "<gradient:#FFF4E4:#DDB216>MelodyMine</gradient> <#FFF4E4><bold>|</bold> <text>"
-text: "<gradient:#F04FE7:#FFF4E4>"
-text_hover: "<gradient:#F04FE7:#DDB216>"
-count_color: "<#DDB216>"
+prefix: "<gradient:#f20ae5:#FFF4E4>MelodyMine</gradient> <#EAEAEA><bold>|</bold> <text>"
+text: "<gradient:#EAEAEA:#E3ACF9>"
+text_hover: "<gradient:#f20ae5:#FFF4E4>"
+count_color: "<#FFD369>"
+content_header: "<st><gradient:#121F31:#F04FE7>                     </gradient></st> <bold><gradient:#F04FE7:#FFF4E4:#F04FE7>MelodyMine</gradient></bold> <st><gradient:#F04FE7:#121F31>                      </st>"
+content_footer: "<st><gradient:#121F31:#F04FE7:#121F31><st>                                                             "
 
 # open website link message.
 website-message: "Click to open website and start voice chat."
@@ -96,7 +101,7 @@ mute-description: "Mute player in voice chat."
 unmute-description: "Unmute player in voice chat."
 toggle-description: "toggle join & leave voice logs"
 control-description: "Mute / Deafen Yourself in website."
-call-description: "Call to Another Player"
+call-description: "Call to Another Player."
 
 
 # Placeholder Messages
@@ -143,10 +148,8 @@ mute-toggle-message: "<prefix>You have Mute from website."
 unmute-toggle-message: "<prefix>You have unMute from website."
 deafen-toggle-message: "<prefix>You have Deafen from website."
 un-deafen-toggle-message: "<prefix>You have unDeafen from website."
-```
 
-11. **Complete the Plugin Installation** 🎉
-    - This completes the first part of the installation process (Plugin). Please proceed to the next stages.
+
 
 ---
 
