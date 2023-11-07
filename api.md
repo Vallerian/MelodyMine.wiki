@@ -122,6 +122,19 @@ This event occurs before a player deafens or undeafens themselves in the Minecra
 
 This event occurs after a player deafens or undeafens themselves in the Minecraft server.
 
+  - 📢 **PostAcceptCallEvent**: This event is triggered after accepting a call.
+  - 📢 **PostDenyCallEvent**: This event is triggered after denying a call.
+  - 📢 **PostEndCallEvent**: This event is triggered after ending a call.
+  - 📢 **PostPendingCallEndEvent**: This event is triggered after ending a pending call.
+  - 📢 **PostStartCallEvent**: This event is triggered after starting a call.
+  - 📢 **PostToggleCallEvent**: This event is triggered after toggling call requests.
+  - 📢 **PreAcceptCallEvent**: This event is triggered before accepting a call. - `(Event Cancellable)`
+  - 📢 **PreDenyCallEvent**: This event is triggered before denying a call. - `(Event Cancellable)`
+  - 📢 **PreEndCallEvent**: This event is triggered before ending a call. - `(Event Cancellable)`
+  - 📢 **PreEndPendingCallEvent**: This event is triggered before ending a pending call. - `(Event Cancellable)`
+  - 📢 **PreStartCallEvent**: This event is triggered before starting a call. - `(Event Cancellable)`
+  - 📢 **PreToggleCallEvent**: This event is triggered before toggling call requests. - `(Event Cancellable)`
+
 
 ## MelodyManager Methods
 
