@@ -122,6 +122,8 @@ This event occurs before a player deafens or undeafens themselves in the Minecra
 
 This event occurs after a player deafens or undeafens themselves in the Minecraft server.
 
+### Call Events ✨
+
 - 📢 **PostAcceptCallEvent**: This event is triggered after accepting a call.
 - 📢 **PostDenyCallEvent**: This event is triggered after denying a call.
 - 📢 **PostEndCallEvent**: This event is triggered after ending a call.
