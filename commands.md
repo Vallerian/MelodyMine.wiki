@@ -32,3 +32,24 @@
   - 🔧 **Description**: player can change mute / deafen in website.
   - 🔑 **Permission**: [melodymine.control]
 
+-------------
+
+- **/melodymine call start <player>** 🔒
+  - 🔧 **Description**: This command is used to initiate a call.
+  - 🔑 **Permission**: [melodymine.call.start]
+
+- **/melodymine call end** 🔒
+  - 🔧 **Description**: This command is used to terminate a call.
+  - 🔑 **Permission**: [melodymine.call.end]
+
+- **/melodymine call accept** 🔒
+  - 🔧 **Description**: This command is used to accept a call.
+  - 🔑 **Permission**: [melodymine.call.accept]
+
+- **/melodymine call deny** 🔒
+  - 🔧 **Description**: This command is used to deny a call.
+  - 🔑 **Permission**: [melodymine.call.deny]
+
+- **/melodymine call toggle** 🔒
+  - 🔧 **Description**: This command is used to toggle call requests.
+  - 🔑 **Permission**: [melodymine.call.toggle]
