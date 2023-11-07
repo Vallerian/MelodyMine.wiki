@@ -53,3 +53,32 @@
   - 🔒 **Description**: This permission is required for accessing the `/melodymine control` command and using shortcuts.
   - 🔑 **Default**: true
   
+- **melodymine.call** 🛡️
+  - 🔒 **Description**: player can use /melodymine call.
+  - 🔑 **Default**: true
+  - 🔑 **Children**:
+    - melodymine.call.start: true
+    - melodymine.call.end: true
+    - melodymine.call.accept: true
+    - melodymine.call.deny: true
+    - melodymine.call.toggle: true
+
+- **melodymine.call.start** 🏁
+  - 🔒 **Description**: Required to start a call.
+  - 🔑 **Default**: true
+
+- **melodymine.call.end** 🏁
+  - 🔒 **Description**: Required to end a call.
+  - 🔑 **Default**: true
+
+- **melodymine.call.accept** 🏁
+  - 🔒 **Description**: Required to accept a call.
+  - 🔑 **Default**: true
+
+- **melodymine.call.deny** 🏁
+  - 🔒 **Description**: Required to deny a call.
+  - 🔑 **Default**: true
+
+- **melodymine.call.toggle** 🏁
+  - 🔒 **Description**: Required to toggle call requests.
+  - 🔑 **Default**: true
