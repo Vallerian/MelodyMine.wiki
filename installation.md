@@ -56,9 +56,8 @@ websocket-auth-key: "" # must be the same in web server auth key
 - You can customize or modify other configurations as needed in relation to your server, or you can leave them as the default settings.
 
 ```yml
-
 # distance that players can hear each other.
-hear-distance: 35
+hear-distance: 32
 
 # update player distance time (as Long)
 update-distance-time: 10 # must be Long (10L = 0.5s, 20L = 1s,...)
@@ -72,10 +71,18 @@ force-voice: false
 # shortcut for toggle self mute in website (Shift + F)
 mute-toggle-shortcut: true
 
+# call configs
+call-pending-time: 600 # must be Long (10L = 0.5s, 20L = 1s,...)
+
 # ----- Message configs -----
 
 # main plugin prefix.
-prefix: "<gradient:#FFF4E4:#DDB216>MelodyMine</gradient> <#FFF4E4><bold>|</bold>"
+prefix: "<gradient:#f20ae5:#FFF4E4>MelodyMine</gradient> <#EAEAEA><bold>|</bold> <text>"
+text: "<gradient:#EAEAEA:#E3ACF9>"
+text_hover: "<gradient:#f20ae5:#FFF4E4>"
+count_color: "<#FFD369>"
+content_header: "<st><gradient:#121F31:#F04FE7>                     </gradient></st> <bold><gradient:#F04FE7:#FFF4E4:#F04FE7>MelodyMine</gradient></bold> <st><gradient:#F04FE7:#121F31>                      </st>"
+content_footer: "<st><gradient:#121F31:#F04FE7:#121F31><st>                                                             "
 
 # open website link message.
 website-message: "Click to open website and start voice chat."
@@ -92,6 +99,10 @@ adminmode-description: "Conversation with players in voice."
 start-description: "Get link to start voice chat."
 mute-description: "Mute player in voice chat."
 unmute-description: "Unmute player in voice chat."
+toggle-description: "toggle join & leave voice logs"
+control-description: "Mute / Deafen Yourself in website."
+call-description: "Call to Another Player."
+
 
 # Placeholder Messages
 placeholder-web-online-true: "Online"
@@ -127,12 +138,9 @@ end-voice-message: "You have end the voice chat."
 end-voice-message-type: "message" # message or actionbar
 
 
-# force voice
-force-voice-message: "<click:run_command:'/melodymine start link'><hover:show_text:'<hover_text>Click to run this command <i>/melodymine start link</i>'><prefix>You must active your voice chat. do <i>/melodymine start link</i></hover></click>"
-
 # force voice title
 force-voice-title: true
-force-voice-title-message: "<hover_text>Force Voice"
+force-voice-title-message: "<text_hover>Force Voice"
 force-voice-subtitle-message: "<text>do <u>/melodymine start link</u> to start"
 
 # control messages
@@ -140,6 +148,7 @@ mute-toggle-message: "<prefix>You have Mute from website."
 unmute-toggle-message: "<prefix>You have unMute from website."
 deafen-toggle-message: "<prefix>You have Deafen from website."
 un-deafen-toggle-message: "<prefix>You have unDeafen from website."
+
 ```
 
 
