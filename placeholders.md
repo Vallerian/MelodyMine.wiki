@@ -62,5 +62,10 @@ placeholder-self-undeafen: "UnDeafen"
 ### **%melodymine_control%**
    - This placeholder reveals the current control state of the player, whether they are muted, unmuted, deafened, or undeafened. 🎚️
 
+### **%melodymine_call%**
+   - This placeholder displays the player currently in a call. 📋
+
+### **%melodymine_pending_call%**
+   - This placeholder displays the player currently in a pending call. 🌟
 
 **These placeholders allow you to enhance your server's display of information on your website and provide valuable insights to your players.**
