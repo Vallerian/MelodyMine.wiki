@@ -140,6 +140,12 @@ The following methods are available in the `MelodyManager` class that you can us
 - `setVolume` 🎚: Set volume for player to another player.
 - `setPlayerSelfMute` ⌚️: Used for muting a player on the website.
 - `setPlayerDeafen` 💡: Used for deafening a player on the website.
+- `startCall` 🛠️: This method is used to initiate a call.
+- `endCall` 🛠️: This method is used to end a call.
+- `endPendingCal` 🛠️: This method is used to end a pending call.
+- `acceptCall` 🛠️: This method is used to accept a call.
+- `denyCall` 🛠️: This method is used to deny a call.
+- `toggleCall` 🛠️: This method is used to toggle call requests.
 
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
