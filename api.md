@@ -144,6 +144,18 @@ This event occurs after a player deafens or undeafens themselves in the Minecraf
 - `(Event Cancellable)`
 
 
+### Sound Events ✨
+- 📢 **PostPauseSoundEvent**: This event is triggered after Pause sound.
+- 📢 **PostPlaySoundEvent**: This event is triggered after Play sound.
+- 📢 **PostStopSoundEvent**: This event is triggered after Stop sound.
+- 📢 **PrePauseSoundEvent**: This event is triggered before Pause sound.
+- `(Event Cancellable)`
+- 📢 **PrePlaySoundEvent**: This event is triggered before toggling Play sound.
+- `(Event Cancellable)`
+- 📢 **PreStopSoundEvent**: This event is triggered before toggling Stop sound.
+- `(Event Cancellable)`
+
+
 ## MelodyManager Methods
 
 The following methods are available in the `MelodyManager` class that you can use to manage your plugin:
@@ -167,6 +179,9 @@ The following methods are available in the `MelodyManager` class that you can us
 - `acceptCall` 🛠️: This method is used to accept a call.
 - `denyCall` 🛠️: This method is used to deny a call.
 - `toggleCall` 🛠️: This method is used to toggle call requests.
+- `playSound` 🛠️: Method to play sounds.
+- `pauseSound` 🛠️: Method to pause sounds.
+- `stopSound` 🛠️: Method to stop sounds.
 
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
