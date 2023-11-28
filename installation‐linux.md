@@ -396,7 +396,6 @@ Include /etc/letsencrypt/options-ssl-apache.conf
 # Websocket server config (https) SSL 
 <IfModule mod_ssl.c>
 <VirtualHost *:443>
-  RewriteEngine On
   ProxyPreserveHost On
   ProxyRequests Off
   
