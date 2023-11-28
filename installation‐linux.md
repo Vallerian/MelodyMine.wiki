@@ -379,12 +379,12 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
   # allow for upgrading to websockets
   RewriteEngine On
   RewriteCond %{HTTP:Upgrade} =websocket [NC]
-  RewriteRule /(.*)           ws://localhost:4000/$1 [P,L]
+  RewriteRule /(.*)           ws://localhost:3000/$1 [P,L]
   RewriteCond %{HTTP:Upgrade} !=websocket [NC]
-  RewriteRule /(.*)           http://localhost:4000/$1 [P,L]
+  RewriteRule /(.*)           http://localhost:3000/$1 [P,L]
 
-  ProxyPass / http://localhost:4000/
-  ProxyPassReverse / http://localhost:4000/
+  ProxyPass / http://localhost:3000/
+  ProxyPassReverse / http://localhost:3000/
 
 SSLCertificateFile /etc/letsencrypt/live/melodymine.taher7.ir/fullchain.pem # change to your domain.
 SSLCertificateKeyFile /etc/letsencrypt/live/melodymine.taher7.ir/privkey.pem # change to your domain.
