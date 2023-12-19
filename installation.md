@@ -262,7 +262,14 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
      NEXTAUTH_URL=          # Your website's URL. 🌐
      WEBSOCKET_URL=         # The URL of your WebSocket server. 🚀
      WEBSOCKET_KEY=         # Use the key from your WebSocket server's .env file (keep it private). 🔑
+
+     TURN_URL="turn:melodymine.taher7.ir:3477" # Your turn Server URL (use this one just for Development). 🌐
+     TURN_USERNAME="melodymine" # Turn Server Username. 📝
+     TURN_PASSWORD="melodymine" # Turn Server Password. 📝
+
      ```
+    - You Can Make Your Own Turn Server With CoTurn [Guild](https://www.metered.ca/blog/coturn/). ⚠️
+    - Do not Use MelodyMine Turn Server in Your Production Server that is not Stable. ⚠️
 
 ## Step 4: Install SSL (If your Install in Websocket Guide Just do `2. Create ssl Folder`).
 
