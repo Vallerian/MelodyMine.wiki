@@ -268,8 +268,8 @@ Now, we need to install the client-side server for your Minecraft plugin. Follow
      TURN_PASSWORD="melodymine" # Turn Server Password. 📝
 
      ```
-**You Can Make Your Own Turn Server With CoTurn [Guild](https://www.metered.ca/blog/coturn/).** ⚠️
-**Do not Use MelodyMine Turn Server in Your Production Server that is not Stable.** ⚠️
+- **You Can Make Your Own Turn Server With CoTurn [Guild](https://www.metered.ca/blog/coturn/).** ⚠️
+- **Do not Use MelodyMine Turn Server in Your Production Server that is not Stable.** ⚠️
 
 ## Step 4: Install SSL (If your Install in Websocket Guide Just do `2. Create ssl Folder`).
 
