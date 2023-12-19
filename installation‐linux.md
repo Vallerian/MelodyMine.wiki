@@ -243,7 +243,16 @@ un-deafen-toggle-message: "<prefix>You have unDeafen from website."
     NEXTAUTH_URL=
     WEBSOCKET_URL=
     WEBSOCKET_KEY=
-    ```
+
+    TURN_URL="turn:melodymine.taher7.ir:3477" # Your turn Server URL (use this one just for Development). 🌐
+    TURN_USERNAME="melodymine" # Turn Server Username. 📝
+    TURN_PASSWORD="melodymine" # Turn Server Password. 📝
+
+     ```
+
+- **You Can Make Your Own Turn Server With CoTurn [Guild](https://www.metered.ca/blog/coturn/).** ⚠️
+- **Do not Use MelodyMine Turn Server in Your Production Server that is not Stable.** ⚠️
+
     - The first item, DATABASE_URL, is the URL of your database, following the format `mysql://username:password@hostname:port/database_name`. Please make sure that the password you provide contains only alphanumeric characters and doesn't include special characters like @#~ or others.
 
 2. **Set NextAuth Secret** 🔒
