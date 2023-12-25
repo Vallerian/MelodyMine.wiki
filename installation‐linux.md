@@ -244,9 +244,9 @@ un-deafen-toggle-message: "<prefix>You have unDeafen from website."
     WEBSOCKET_URL=
     WEBSOCKET_KEY=
 
-    TURN_URL="turn:melodymine.taher7.ir:3477" # Your turn Server URL (use this one just for Development). 🌐
-    TURN_USERNAME="melodymine" # Turn Server Username. 📝
-    TURN_PASSWORD="melodymine" # Turn Server Password. 📝
+    TURN_URL=turn:melodymine.taher7.ir:3477 # Your turn Server URL (use this one just for Development). 🌐
+    TURN_USERNAME=melodymine # Turn Server Username. 📝
+    TURN_PASSWORD=melodymine # Turn Server Password. 📝
 
      ```
 
