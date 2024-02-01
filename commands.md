@@ -51,3 +51,7 @@
 - **/melodymine call toggle** 🔒
   - 🔧 **Description**: This command is used to toggle call requests.
   - 🔑 **Permission**: [melodymine.call.toggle]
+
+- **/melodymine status** 🔒
+  - 🔧 **Description**: This command is used to check voice information.
+  - 🔑 **Permission**: [melodymine.status]
