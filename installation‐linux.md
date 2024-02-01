@@ -1,5 +1,7 @@
 # 🚀 MelodyMine Linux Installation Guide
 
+### [Before starting the installation process you have to click on the Star ⭐ button on top-right of home page 😉](https://github.com/Vallerian/MelodyMine)
+
 🔔 **Note:** All three parts of MelodyMine (Plugin, WebSocket Server, Next.js Server) need to be hosted on the same VPS.
 
 ## Plugin Installation
