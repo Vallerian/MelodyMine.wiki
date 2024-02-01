@@ -82,3 +82,12 @@
 - **melodymine.call.toggle** 🏁
   - 🔒 **Description**: Required to toggle call requests.
   - 🔑 **Default**: true
+
+- **melodymine.status** 🏁
+  - 🔒 **Description**: Required to players can use `/melodymine status` command.
+  - 🔑 **Default**: true
+
+- **melodymine.status.others** 🏁
+  - 🔒 **Description**: Required to check others players voice information.
+  - 🔑 **Default**: op
+
