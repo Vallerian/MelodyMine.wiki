@@ -2,7 +2,7 @@
 
 Follow these steps to install the MelodyMine plugin on your Minecraft server
 
-[# Before starting the installation process you have to click on the star button on top-right of home page](https://github.com/Vallerian/MelodyMine)
+# [Before starting the installation process you have to click on the star button on top-right of home page](https://github.com/Vallerian/MelodyMine)
 
 ## Step 1: Download the Plugin
 
