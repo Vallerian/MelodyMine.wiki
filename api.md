@@ -185,6 +185,8 @@ The following methods are available in the `MelodyManager` class that you can us
 - `playSound` 🛠️: Method to play sounds.
 - `pauseSound` 🛠️: Method to pause sounds.
 - `stopSound` 🛠️: Method to stop sounds.
+- `showPlayerIsTalking` 🛠️:  Method to update player talk status.
+- `renewData` 🛠️: Method to renew all players data.
 
 
 Feel free to explore and utilize these events and methods in your Minecraft plugin to enhance your server's functionality.
