@@ -111,7 +111,6 @@ unmute-description: "Unmute player in voice chat."
 toggle-description: "toggle join & leave voice logs"
 control-description: "Mute / Deafen Yourself in website."
 call-description: "Call to Another Player."
-status-description: "Check Player Voice Status."
 
 # Placeholder Messages
 placeholder-web-online-true: "Online"
@@ -126,6 +125,7 @@ placeholder-self-mute: "Mute"
 placeholder-self-unmute: "unMute"
 placeholder-self-deafen: "Deafen"
 placeholder-self-undeafen: "UnDeafen"
+
 
 # website status messages, placeholders {PLAYER}
 
@@ -156,6 +156,97 @@ mute-toggle-message: "<prefix>You have Mute from website."
 unmute-toggle-message: "<prefix>You have unMute from website."
 deafen-toggle-message: "<prefix>You have Deafen from website."
 un-deafen-toggle-message: "<prefix>You have unDeafen from website."
+
+
+
+# ------ Talk View Configs ------
+bossbar-talk:
+  # Enable Feature
+  enable: true
+
+  configs:
+    # on Active Talk Configs
+    active:
+      enable: true
+      color: "green"
+      text: "<green>🎤"
+
+    # on Inactive Talk Configs
+    inactive:
+      enable: false
+      color: ""
+      text: ""
+
+    # on Player Self Mute Configs
+    self-mute:
+      enable: true
+      color: "yellow"
+      text: "<yellow>🔇"
+
+    # on Player Server Mute Configs
+    server-mute:
+      enable: true
+      color: "red"
+      text: "<red>🚫"
+
+
+nametag-talk:
+  # Enable Feature
+  enable: true
+
+  configs:
+    # on Active Talk Configs
+    active:
+      enable: true
+      text-visible: true
+      text: "<green>🎤"
+      position:
+        x: 0.0
+        y: 2.1
+        z: 0.0
+      item:
+        type: "AIR"
+        custom-data: 0
+
+    # on Inactive Talk Configs
+    inactive:
+      enable: false
+      text-visible: true
+      text: ""
+      custom-data: 0
+      position:
+        x: 0.0
+        y: 2.1
+        z: 0.0
+      item:
+        type: "AIR"
+        custom-data: 0
+
+    # on Player Self Mute Configs
+    self-mute:
+      enable: false
+      text-visible: true
+      text: "<yellow>🔇"
+      position:
+        x: 0.0
+        y: 2.1
+        z: 0.0
+      item:
+        type: "AIR"
+        custom-data: 0
+
+    # on Player Server Mute Configs
+    server-mute:
+      enable: true
+      text-visible: true
+      text: "<red>🚫"
+      position:
+        x: 0.0
+        y: 2.1
+        z: 0.0
+      item:
+        type: "AIR"
+        custom-data: 0
 ```
 
 
