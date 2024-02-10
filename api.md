@@ -155,6 +155,9 @@ This event occurs after a player deafens or undeafens themselves in the Minecraf
 - 📢 **PreStopSoundEvent**: This event is triggered before toggling Stop sound.
 - `(Event Cancellable)`
 
+### PlayerChangeTalkEvent 🔈
+### PreRenewData 🔈
+### PostRenewData 🔈
 
 ## MelodyManager Methods
 
