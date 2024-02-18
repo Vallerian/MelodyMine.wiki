@@ -156,8 +156,12 @@ This event occurs after a player deafens or undeafens themselves in the Minecraf
 - `(Event Cancellable)`
 
 ### PlayerChangeTalkEvent 🔈
-### PreRenewData 🔈
-### PostRenewData 🔈
+
+### PreRenewConnectionDataEvent🔈
+### PostRenewConnectionDataEvent🔈
+
+### PreRenewDistanceDataEvent🔈
+### PostRenewDistanceDataEvent🔈
 
 ## MelodyManager Methods
 
