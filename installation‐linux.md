@@ -68,6 +68,16 @@ mute-toggle-shortcut: true
 call-pending-time: 600 # must be Long (10L = 0.5s, 20L = 1s,...)
 
 
+# Renew Player Location data from Server to Web
+# !!!important!!!  (max-distance < connect-distance < volume-distance < disconnect-distance) !!!important!!!
+# Example: max-distance: 30 < connect-distance: 80 < volume-distance: 130 < disconnect-distance: 230
+renew-configs:
+  update-interval: 30 # must be Long (10L = 0.5s, 20L = 1s,...)
+  connect-distance: 80 # connect player to other players distance.
+  volume-distance: 130 # update player location to other players distance.
+  disconnect-distance: 230 # disconnect player to other players distance.
+
+
 # ------ sound configs ------
 
 3D-sound: true # player voice 3D mode.
@@ -77,13 +87,6 @@ ref-distance: 5  # distance that players can hear each other max volume.
 inner-angle: 120 # angle that players can hear each other max volume.
 outer-angle: 180 # angle that players can hear each other.
 outer-volume: 0.3 # outer angle volume.
-
-
-# update player voice connection time (as Long)
-update-connection-time: 60 # must be Long (10L = 0.5s, 20L = 1s,...)
-
-# update player distance time (as Long)
-update-distance-time: 20 # must be Long (10L = 0.5s, 20L = 1s,...)
 
 # ----- Message configs -----
 
