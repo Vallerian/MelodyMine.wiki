@@ -77,6 +77,12 @@ renew-configs:
   disconnect-distance: 230 # disconnect player to other players distance.
 
 
+# The worlds in which voice chat is disabled.
+disable-worlds:
+  - "world_nether"
+#  - "world_the_nether"
+
+
 # ------ sound configs ------
 
 3D-sound: true # player voice 3D mode.
