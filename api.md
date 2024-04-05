@@ -163,6 +163,9 @@ This event occurs after a player deafens or undeafens themselves in the Minecraf
 ### PreRenewDistanceDataEvent🔈
 ### PostRenewDistanceDataEvent🔈
 
+### PreChangeSoundVolumeEvent🔈
+### PostChangeSoundVolumeEvent🔈
+
 ## MelodyManager Methods
 
 The following methods are available in the `MelodyManager` class that you can use to manage your plugin:
